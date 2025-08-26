@@ -1,0 +1,2522 @@
+{
+  "abi": [
+    {
+      "type": "function",
+      "name": "ADMIN_ROLE",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "bytes32", "internalType": "bytes32" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "DEFAULT_ADMIN_ROLE",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "bytes32", "internalType": "bytes32" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "ETH_PID",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "RCC",
+      "inputs": [],
+      "outputs": [
+        { "name": "", "type": "address", "internalType": "contract IERC20" }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "RCC_PID",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "UPGRADE_INTERFACE_VERSION",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "string", "internalType": "string" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "UPGRADE_ROLE",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "bytes32", "internalType": "bytes32" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "addPool",
+      "inputs": [
+        {
+          "name": "_stTokenAddress",
+          "type": "address",
+          "internalType": "address"
+        },
+        { "name": "_poolWeight", "type": "uint256", "internalType": "uint256" },
+        {
+          "name": "_minDepositAmount",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        {
+          "name": "_unstakeLockedBlocks",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        { "name": "_withUpdate", "type": "bool", "internalType": "bool" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "claim",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "claimPaused",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "bool", "internalType": "bool" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "deposit",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        { "name": "_amount", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "depositETH",
+      "inputs": [],
+      "outputs": [],
+      "stateMutability": "payable"
+    },
+    {
+      "type": "function",
+      "name": "endBlock",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "getMultiplier",
+      "inputs": [
+        { "name": "_from", "type": "uint256", "internalType": "uint256" },
+        { "name": "_to", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [
+        { "name": "multiplier", "type": "uint256", "internalType": "uint256" }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "getRoleAdmin",
+      "inputs": [
+        { "name": "role", "type": "bytes32", "internalType": "bytes32" }
+      ],
+      "outputs": [{ "name": "", "type": "bytes32", "internalType": "bytes32" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "grantRole",
+      "inputs": [
+        { "name": "role", "type": "bytes32", "internalType": "bytes32" },
+        { "name": "account", "type": "address", "internalType": "address" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "hasRole",
+      "inputs": [
+        { "name": "role", "type": "bytes32", "internalType": "bytes32" },
+        { "name": "account", "type": "address", "internalType": "address" }
+      ],
+      "outputs": [{ "name": "", "type": "bool", "internalType": "bool" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "initialize",
+      "inputs": [
+        {
+          "name": "_RCC",
+          "type": "address",
+          "internalType": "contract IERC20"
+        },
+        { "name": "_startBlock", "type": "uint256", "internalType": "uint256" },
+        { "name": "_endBlock", "type": "uint256", "internalType": "uint256" },
+        { "name": "_rccPerBlock", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "massUpdatePools",
+      "inputs": [],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "pauseClaim",
+      "inputs": [],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "pauseWithdraw",
+      "inputs": [],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "paused",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "bool", "internalType": "bool" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "pendingRCC",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        { "name": "_user", "type": "address", "internalType": "address" }
+      ],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "pendingRCCByBlockNumber",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        { "name": "_user", "type": "address", "internalType": "address" },
+        { "name": "_blockNumber", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "pool",
+      "inputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "outputs": [
+        {
+          "name": "stTokenAddress",
+          "type": "address",
+          "internalType": "address"
+        },
+        { "name": "poolWeight", "type": "uint256", "internalType": "uint256" },
+        {
+          "name": "lastRewardBlock",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        { "name": "accRCCPerST", "type": "uint256", "internalType": "uint256" },
+        {
+          "name": "stTokenAmount",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        {
+          "name": "minDepositAmount",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        {
+          "name": "unstakeLockedBlocks",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "poolLength",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "proxiableUUID",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "bytes32", "internalType": "bytes32" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "rccPerBlock",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "renounceRole",
+      "inputs": [
+        { "name": "role", "type": "bytes32", "internalType": "bytes32" },
+        {
+          "name": "callerConfirmation",
+          "type": "address",
+          "internalType": "address"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "restakeBySystem",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        { "name": "_user", "type": "address", "internalType": "address" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "restakeByUser",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "revokeRole",
+      "inputs": [
+        { "name": "role", "type": "bytes32", "internalType": "bytes32" },
+        { "name": "account", "type": "address", "internalType": "address" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "setEndBlock",
+      "inputs": [
+        { "name": "_endBlock", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "setPoolWeight",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        { "name": "_poolWeight", "type": "uint256", "internalType": "uint256" },
+        { "name": "_withUpdate", "type": "bool", "internalType": "bool" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "setRCC",
+      "inputs": [
+        { "name": "_RCC", "type": "address", "internalType": "contract IERC20" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "setRCCPerBlock",
+      "inputs": [
+        { "name": "_rccPerBlock", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "setStartBlock",
+      "inputs": [
+        { "name": "_startBlock", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "stakingBalance",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        { "name": "_user", "type": "address", "internalType": "address" }
+      ],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "startBlock",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "supportsInterface",
+      "inputs": [
+        { "name": "interfaceId", "type": "bytes4", "internalType": "bytes4" }
+      ],
+      "outputs": [{ "name": "", "type": "bool", "internalType": "bool" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "totalPoolWeight",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "uint256", "internalType": "uint256" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "unpauseClaim",
+      "inputs": [],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "unpauseWithdraw",
+      "inputs": [],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "unstake",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        { "name": "_amount", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "updatePool",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "updatePool",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        {
+          "name": "_minDepositAmount",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        {
+          "name": "_unstakeLockedBlocks",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "upgradeToAndCall",
+      "inputs": [
+        {
+          "name": "newImplementation",
+          "type": "address",
+          "internalType": "address"
+        },
+        { "name": "data", "type": "bytes", "internalType": "bytes" }
+      ],
+      "outputs": [],
+      "stateMutability": "payable"
+    },
+    {
+      "type": "function",
+      "name": "user",
+      "inputs": [
+        { "name": "", "type": "uint256", "internalType": "uint256" },
+        { "name": "", "type": "address", "internalType": "address" }
+      ],
+      "outputs": [
+        { "name": "stAmount", "type": "uint256", "internalType": "uint256" },
+        { "name": "finishedRCC", "type": "uint256", "internalType": "uint256" },
+        { "name": "pendingRCC", "type": "uint256", "internalType": "uint256" }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "withdraw",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "withdrawAmount",
+      "inputs": [
+        { "name": "_pid", "type": "uint256", "internalType": "uint256" },
+        { "name": "_user", "type": "address", "internalType": "address" }
+      ],
+      "outputs": [
+        {
+          "name": "requestAmount",
+          "type": "uint256",
+          "internalType": "uint256"
+        },
+        {
+          "name": "pendingWithdrawAmount",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "withdrawPaused",
+      "inputs": [],
+      "outputs": [{ "name": "", "type": "bool", "internalType": "bool" }],
+      "stateMutability": "view"
+    },
+    {
+      "type": "event",
+      "name": "AddPool",
+      "inputs": [
+        {
+          "name": "stTokenAddress",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "poolWeight",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "lastRewardBlock",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "minDepositAmount",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "unstakeLockedBlocks",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "AutoRestakeBySystem",
+      "inputs": [
+        {
+          "name": "pid",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "user",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Claim",
+      "inputs": [
+        {
+          "name": "user",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "poolId",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "rccReward",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Deposit",
+      "inputs": [
+        {
+          "name": "user",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "poolId",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "amount",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Initialized",
+      "inputs": [
+        {
+          "name": "version",
+          "type": "uint64",
+          "indexed": false,
+          "internalType": "uint64"
+        }
+      ],
+      "anonymous": false
+    },
+    { "type": "event", "name": "PauseClaim", "inputs": [], "anonymous": false },
+    {
+      "type": "event",
+      "name": "PauseWithdraw",
+      "inputs": [],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Paused",
+      "inputs": [
+        {
+          "name": "account",
+          "type": "address",
+          "indexed": false,
+          "internalType": "address"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "RequestUnstake",
+      "inputs": [
+        {
+          "name": "user",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "poolId",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "amount",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "RoleAdminChanged",
+      "inputs": [
+        {
+          "name": "role",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "previousAdminRole",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "newAdminRole",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "RoleGranted",
+      "inputs": [
+        {
+          "name": "role",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "account",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "sender",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "RoleRevoked",
+      "inputs": [
+        {
+          "name": "role",
+          "type": "bytes32",
+          "indexed": true,
+          "internalType": "bytes32"
+        },
+        {
+          "name": "account",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "sender",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "SetEndBlock",
+      "inputs": [
+        {
+          "name": "endBlock",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "SetPoolWeight",
+      "inputs": [
+        {
+          "name": "poolId",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "poolWeight",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "totalPoolWeight",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "SetRCC",
+      "inputs": [
+        {
+          "name": "RCC",
+          "type": "address",
+          "indexed": true,
+          "internalType": "contract IERC20"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "SetRCCPerBlock",
+      "inputs": [
+        {
+          "name": "rccPerBlock",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "SetStartBlock",
+      "inputs": [
+        {
+          "name": "startBlock",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "UnpauseClaim",
+      "inputs": [],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "UnpauseWithdraw",
+      "inputs": [],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Unpaused",
+      "inputs": [
+        {
+          "name": "account",
+          "type": "address",
+          "indexed": false,
+          "internalType": "address"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "UpdatePool",
+      "inputs": [
+        {
+          "name": "poolId",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "lastRewardBlock",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "totalRCC",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "UpdatePoolInfo",
+      "inputs": [
+        {
+          "name": "poolId",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "minDepositAmount",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "unstakeLockedBlocks",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Upgraded",
+      "inputs": [
+        {
+          "name": "implementation",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        }
+      ],
+      "anonymous": false
+    },
+    {
+      "type": "event",
+      "name": "Withdraw",
+      "inputs": [
+        {
+          "name": "user",
+          "type": "address",
+          "indexed": true,
+          "internalType": "address"
+        },
+        {
+          "name": "poolId",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        },
+        {
+          "name": "amount",
+          "type": "uint256",
+          "indexed": false,
+          "internalType": "uint256"
+        },
+        {
+          "name": "blockNumber",
+          "type": "uint256",
+          "indexed": true,
+          "internalType": "uint256"
+        }
+      ],
+      "anonymous": false
+    },
+    { "type": "error", "name": "AccessControlBadConfirmation", "inputs": [] },
+    {
+      "type": "error",
+      "name": "AccessControlUnauthorizedAccount",
+      "inputs": [
+        { "name": "account", "type": "address", "internalType": "address" },
+        { "name": "neededRole", "type": "bytes32", "internalType": "bytes32" }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "AddressEmptyCode",
+      "inputs": [
+        { "name": "target", "type": "address", "internalType": "address" }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "ERC1967InvalidImplementation",
+      "inputs": [
+        {
+          "name": "implementation",
+          "type": "address",
+          "internalType": "address"
+        }
+      ]
+    },
+    { "type": "error", "name": "ERC1967NonPayable", "inputs": [] },
+    { "type": "error", "name": "EnforcedPause", "inputs": [] },
+    { "type": "error", "name": "ExpectedPause", "inputs": [] },
+    { "type": "error", "name": "FailedCall", "inputs": [] },
+    { "type": "error", "name": "InvalidInitialization", "inputs": [] },
+    { "type": "error", "name": "NotInitializing", "inputs": [] },
+    {
+      "type": "error",
+      "name": "SafeERC20FailedOperation",
+      "inputs": [
+        { "name": "token", "type": "address", "internalType": "address" }
+      ]
+    },
+    { "type": "error", "name": "UUPSUnauthorizedCallContext", "inputs": [] },
+    {
+      "type": "error",
+      "name": "UUPSUnsupportedProxiableUUID",
+      "inputs": [
+        { "name": "slot", "type": "bytes32", "internalType": "bytes32" }
+      ]
+    }
+  ],
+  "bytecode": {
+    "object": "0x60a08060405234602957306080526131a3908161002e8239608051818181611535015261162e0152f35b5f80fdfe6080806040526004361015610012575f80fd5b5f3560e01c90816301ffc9a7146123605750806302559004146123435780630522de3c14612328578063081e3eda1461230b578063083c6323146122ee578063115482341461229c578063248a9ca31461227e5780632e1a7d4d14611fae5780632f2ff15d14611f7d5780632f3ffb9f14611f5b57806336568abe14611f1757806337849b3c14611ebc578063379607f514611c0e5780633b82783e14611bd957806341721ab714611baf57806348cd4cb114611b935780634a4ec60914611a915780634ec81af11461186b5780634f1ef286146115b257806351eb05a61461158957806352d1902d146115235780635bb6d007146114825780635c975abb146114415780636155e3de146113aa578063630b5ba11461139257806370ff01731461137557806375b238fc1461133b5780638dbb1e3a1461131a5780638ff095f91461127d57806391d14854146112285780639e2c8a5b1461103a578063a217fddf14610c6b578063a72d5bf41461100e578063ab5e124a14610fe9578063ad3cb1cc14610f8b578063b6d9d91914610d44578063b908afa814610d0a578063bed66c0814610c85578063bfc3ebba14610c6b578063c713aa9414610c18578063d547741f14610be2578063d86c044414610b6f578063de065caa14610ad5578063e2bbb158146108bb578063f35e4a6e14610868578063f5485d32146107f1578063f6326fb314610515578063f80e79d71461047e578063fad07ece1461038f578063fe313112146103135763ff4233571461024d575f80fd5b3461030f57604036600319011261030f576004356102696123b3565b610276600554831061244f565b5f905f925f52600660205260405f209060018060a01b03165f5260205260405f209160035f93019283545b8082106102b8576040848482519182526020820152f35b90926102c484866124e8565b5060014391015411156102f2575b6102ea6001916102e286886124e8565b505490612501565b9301906102a1565b916102ea6103066001926102e287896124e8565b939150506102d2565b5f80fd5b3461030f57602036600319011261030f5760043560055481101561030f5761033c60e091612433565b5060018060a01b0381541690600181015490600281015460038201546004830154916006600585015494015494604051968752602087015260408601526060850152608084015260a083015260c0820152f35b3461030f57606036600319011261030f57602435600435604435801515810361030f576103ba612a65565b6103c7600554831061244f565b821561044357610436575b6103f5826103f060045460016103e786612433565b5001549061250e565b612501565b60045581600161040483612433565b5001557f4b8fa3d6a87cb21d1bf4978bf60628ae358a28ac7f39de1751a481c6dd9576176020600454604051908152a3005b61043e612790565b6103d2565b60405162461bcd60e51b81526020600482015260136024820152721a5b9d985b1a59081c1bdbdb081dd95a59da1d606a1b6044820152606490fd5b3461030f57602036600319011261030f5761051360043561049d6129e4565b6104aa600554821061244f565b6104b381612433565b50905f52600660205260405f2060018060a01b0333165f526020525f61050c6002610501670de0b6b3a76400006104f56040862096600388549101549061251b565b0460018601549061250e565b930192835490612501565b9155612eb0565b005b5f36600319011261030f576105286129e4565b600554156107dd5760055f8190527f036b6384b5eca791c62761152d0c79bb0604c104a5fb6f4eb0703f3154bb3db0805461057c929190610572906001600160a01b0316156128ed565b0154341015612998565b6105855f612433565b50335f9081527f54cdd369e4e8a8515e52ca72ec816c2101831ad1f18bf44102ed171459c9b4f8602052604090206005549091906105c490151561244f565b6105cd5f612691565b8154806106ee575b3461069b575b506004810180543481019081108061065657150290558154600390910154600191670de0b6b3a7640000916106239181810281810490921490151790811515025b9190612e55565b049101555f6040513481527f90890809c654f11d6e72a28fa60149770a0d11ec6c92319d6ceb2bb0a4ea1a1560203392a3005b60405162461bcd60e51b815260206004820152601b60248201527f706f6f6c207374546f6b656e416d6f756e74206f766572666c6f7700000000006044820152606490fd5b348101908110806106b05715028255826105db565b60405162461bcd60e51b815260206004820152601660248201527575736572207374416d6f756e74206f766572666c6f7760501b6044820152606490fd5b6003820154670de0b6b3a76400009061071790838102848104909114841517908115150261061c565b046001840154810390811190811502906107985780610737575b506105d5565b6002840190815490810190811080610753571502905583610731565b60405162461bcd60e51b815260206004820152601860248201527f757365722070656e64696e67524343206f766572666c6f7700000000000000006044820152606490fd5b60405162461bcd60e51b815260206004820152601e60248201527f6163635354207375622066696e6973686564524343206f766572666c6f7700006044820152606490fd5b634e487b7160e01b5f52603260045260245ffd5b3461030f57602036600319011261030f5761080a6123c9565b610812612a65565b6003805462010000600160b01b031916601092831b62010000600160b01b03161790819055901c6001600160a01b03167f153aae53b92218044bd5f43922617c6b253e50ac98a41b44c3acb5625ded34885f80a2005b3461030f57602036600319011261030f57600435610884612a65565b610892600154821115612939565b805f557f63b90b79f11a0f132bcb2c4a4ddd44abda45c1308a83b2919318df7f5f8b7be45f80a2005b3461030f576108c93661241d565b6108d16129e4565b6108de600554831061244f565b8115610a90576108ed82612433565b506108fd60058201548311612998565b8115159081610a46575b5061091183612433565b50835f52600660205260405f2060018060a01b0333165f5260205260405f209161093e600554861061244f565b61094785612691565b825490816109e1575b6109cc575b506004810180548481019081108061065657150290558154600390910154600191670de0b6b3a76400009161099a91818102818104909214901517908115150261061c565b049101556040519081527f90890809c654f11d6e72a28fa60149770a0d11ec6c92319d6ceb2bb0a4ea1a1560203392a3005b838101908110806106b0571502825584610955565b6003830154670de0b6b3a764000090610a0a90848102858104909114851517908115150261061c565b046001850154810390811190811502906107985780610a2a575b50610950565b6002850190815490810190811080610753571502905586610a24565b546040516323b872dd60e01b602082015233602482015230604482015260648082018590528152610a8a916001600160a01b0316610a856084836123df565b61300c565b83610907565b60405162461bcd60e51b815260206004820152601f60248201527f6465706f736974206e6f7420737570706f727420455448207374616b696e67006044820152606490fd5b3461030f575f36600319011261030f57610aed612a65565b60035460ff8160081c1615610b2a5761ff0019166003557fe72cb12952f056e3e7496019725f20a13108ca420f67f1ee9c9cdab73fb8ce855f80a1005b60405162461bcd60e51b815260206004820152601f60248201527f636c61696d20686173206265656e20616c726561647920756e706175736564006044820152606490fd5b3461030f57606036600319011261030f57604435602435600435610b91612a65565b610b9e600554821061244f565b816005610baa83612433565b500155826006610bb983612433565b5001557f30dffdedaa3e3b4849298233f7cd71d229956e875ab09270498c96b7cf9181fd5f80a4005b3461030f57604036600319011261030f57610513600435610c016123b3565b90610c13610c0e82612489565b612ad4565b612db9565b3461030f57602036600319011261030f57600435610c34612a65565b610c41815f541115612939565b806001557f1132c5baccb51da3d049fabc819697dc845fa224ad59d9b555507d6446b408505f80a2005b3461030f575f36600319011261030f5760206040515f8152f35b3461030f57602036600319011261030f57600435610ca1612a65565b8015610cd157806002557f4c70925b625536dd633f6bd2d615c67fddc2e7c63c31164047a981a0df3fee545f80a2005b60405162461bcd60e51b815260206004820152601160248201527034b73b30b634b2103830b930b6b2ba32b960791b6044820152606490fd5b3461030f575f36600319011261030f5760206040517fcab03bc4dbcc648cd59d6bbe9f848d1e9092f914016aa290ee92e18700d1e6f98152f35b3461030f5760a036600319011261030f57610d5d6123c9565b60243560443560643592608435801515810361030f57610d7b612a65565b60055415610f7357610d976001600160a01b03831615156128ed565b8415610f2e57600154431015610ef957610eec575b5f548043115f14610ee6575043935b610dc784600454612501565b6004556040519160e0830183811067ffffffffffffffff821117610ed25760405260018060a01b0316928383526020830191858352604084019387855260608101905f8252608081015f815260a0820185815260c0830191858352600554600160401b811015610ed257806001610e419201600555612433565b959095610ebf577f0fa296fce13e7a0e622b3a892e66220c248337289483a3cfa4130cde0caa13469960409960069660018060a01b039051166bffffffffffffffffffffffff60a01b8954161788555160018801555160028701555160038601555160048501555160058401555191015582519182526020820152a4005b634e487b7160e01b5f525f60045260245ffd5b634e487b7160e01b5f52604160045260245ffd5b93610dbb565b610ef4612790565b610dac565b60405162461bcd60e51b815260206004820152600d60248201526c105b1c9958591e48195b991959609a1b6044820152606490fd5b60405162461bcd60e51b815260206004820152601e60248201527f696e76616c6964207769746864726177206c6f636b656420626c6f636b7300006044820152606490fd5b610f866001600160a01b038316156128ed565b610d97565b3461030f575f36600319011261030f576040805190610faa81836123df565b600582526020820191640352e302e360dc1b83528151928391602083525180918160208501528484015e5f828201840152601f01601f19168101030190f35b3461030f575f36600319011261030f57602060ff60035460081c166040519015158152f35b3461030f575f36600319011261030f5760035460405160109190911c6001600160a01b03168152602090f35b3461030f576110483661241d565b6110506129e4565b600554821061105e8161244f565b61106d60ff60035416156124a7565b61107683612433565b50835f52600660205260405f2060018060a01b0333165f5260205260405f2091838354106111e4576110a79061244f565b6110b084612691565b815491600382019184670de0b6b3a76400006110cd85548761251b565b04946110df600185019687549061250e565b806111cd575b5081611147575b505091611116916004670de0b6b3a7640000940161110b87825461250e565b90555490549061251b565b0490556040519081527fc80277265097707f6f12a4ac4c09d46c9926e2eea2536f63616cb04d9fcad7d660203392a3005b906111549194929461250e565b82556003820191611169600685015443612501565b604051936040850185811067ffffffffffffffff821117610ed257604052878552602085019182528054600160401b811015610ed2576111ae916001820181556124e8565b959095610ebf57935185555160019094019390935591908460046110ec565b6111dc60028601918254612501565b9055886110e5565b606460405162461bcd60e51b815260206004820152602060248201527f4e6f7420656e6f756768207374616b696e6720746f6b656e2062616c616e63656044820152fd5b3461030f57604036600319011261030f576112416123b3565b6004355f525f8051602061312e83398151915260205260405f209060018060a01b03165f52602052602060ff60405f2054166040519015158152f35b3461030f575f36600319011261030f57611295612a65565b60035460ff8160081c166112d55761ff001916610100176003557f6d73d6b34c378ab3bf6630206d60b7882801b91d03ee20d016ff0d5054db81e15f80a1005b60405162461bcd60e51b815260206004820152601d60248201527f636c61696d20686173206265656e20616c7265616479207061757365640000006044820152606490fd5b3461030f57602061133361132d3661241d565b906127bf565b604051908152f35b3461030f575f36600319011261030f5760206040517f589d473ba17c0f47d494622893831497bad25919b9afb8e33e9521b8963fccde8152f35b3461030f575f36600319011261030f576020600254604051908152f35b3461030f575f36600319011261030f57610513612790565b3461030f575f36600319011261030f576113c2612a65565b60035460ff81166113fd5760ff19166001176003557f8099f593a6aaecd68b6494933cd71f703376ac3975be83692e1b7d800abf68375f80a1005b606460405162461bcd60e51b815260206004820152602060248201527f776974686472617720686173206265656e20616c7265616479207061757365646044820152fd5b3461030f575f36600319011261030f57602060ff7fcd5ed15c6e187e77e9aee88184c21f4f2182ab5827cb3b7e07fbedcd63f0330054166040519015158152f35b3461030f575f36600319011261030f5761149a612a65565b60035460ff8116156114d35760ff19166003557f1c84bcaead48b692cc46b9b12e9a068951a59c99a2e2bf10b00b60b403cf12e25f80a1005b60405162461bcd60e51b815260206004820152602260248201527f776974686472617720686173206265656e20616c726561647920756e70617573604482015261195960f21b6064820152608490fd5b3461030f575f36600319011261030f577f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316300361157a5760206040515f8051602061310e8339815191528152f35b63703e46dd60e11b5f5260045ffd5b3461030f57602036600319011261030f576105136004356115ad600554821061244f565b612691565b604036600319011261030f576115c66123c9565b6024359067ffffffffffffffff821161030f573660238301121561030f578160040135906115f382612401565b9161160160405193846123df565b8083526020830193366024838301011161030f57815f926024602093018737840101526001600160a01b037f000000000000000000000000000000000000000000000000000000000000000016308114908115611849575b5061157a57335f9081527f51ff8df60edaa40cfc24d457ff5b0e39322fe5108aba96bab2b7d4c8da7530a9602052604090205460ff1615611812576001600160a01b0381169283156117cd576040516352d1902d60e01b8152602081600481885afa5f9181611799575b506116db5784634c9c8ce360e01b5f5260045260245ffd5b805f8051602061310e8339815191528692036117875750823b15611775575f8051602061310e83398151915280546001600160a01b031916821790557fbc7cd75a20ee27fd9adebab32041f755214dbc6bffa90cc0225b39da2e5c2d3b5f80a282511561175c575f8091610513945190845af4611756612a1e565b9161308f565b5050503461176657005b63b398979f60e01b5f5260045ffd5b634c9c8ce360e01b5f5260045260245ffd5b632a87526960e21b5f5260045260245ffd5b9091506020813d6020116117c5575b816117b5602093836123df565b8101031261030f575190866116c3565b3d91506117a8565b60405162461bcd60e51b815260206004820152601e60248201527f496e76616c696420696d706c656d656e746174696f6e206164647265737300006044820152606490fd5b63e2517d3f60e01b5f52336004527fcab03bc4dbcc648cd59d6bbe9f848d1e9092f914016aa290ee92e18700d1e6f960245260445ffd5b5f8051602061310e833981519152546001600160a01b03161415905084611659565b3461030f57608036600319011261030f576118846123c9565b60243590604435606435905f8051602061314e833981519152549260ff8460401c16159367ffffffffffffffff811680159081611a89575b6001149081611a7f575b159081611a76575b50611a675767ffffffffffffffff1981166001175f8051602061314e8339815191525584611a3b575b508185111580611a32575b156119f85761190f613064565b611917613064565b61192033612b1a565b5061192a33612bb6565b5061193433612c6f565b5061193d612a65565b6003805462010000600160b01b031916601092831b62010000600160b01b0316179081905560405195911c6001600160a01b03167f153aae53b92218044bd5f43922617c6b253e50ac98a41b44c3acb5625ded34885f80a25f556001556002556119a357005b60207fc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d29168ff0000000000000000195f8051602061314e83398151915254165f8051602061314e8339815191525560018152a1005b60405162461bcd60e51b8152602060048201526012602482015271696e76616c696420706172616d657465727360701b6044820152606490fd5b50821515611902565b68ffffffffffffffffff191668010000000000000001175f8051602061314e83398151915255856118f7565b63f92ee8a960e01b5f5260045ffd5b905015876118ce565b303b1591506118c6565b8691506118bc565b3461030f57604036600319011261030f57600435611aad6123b3565b611ab56129e4565b611abd612a65565b611aca600554831061244f565b611ad382612433565b50825f52600660205260405f2060018060a01b0383165f5260205260405f2080548015611b4e5761050c6002610501670de0b6b3a76400006104f55f956003611b1e9901549061251b565b6001600160a01b0316907f576ec3b360f140d87afea4d5a33ad02de474575ed2072856aed14eacde0d03db5f80a3005b60405162461bcd60e51b815260206004820152601c60248201527f696e76616c69642072657374616b652075736572206163636f756e74000000006044820152606490fd5b3461030f575f36600319011261030f5760205f54604051908152f35b3461030f57606036600319011261030f576020611333611bcd6123b3565b6044359060043561254c565b3461030f57604036600319011261030f576020611333600435611bfa6123b3565b611c07600554831061244f565b439161254c565b3461030f57602036600319011261030f57600435611c2a6129e4565b6005548110611c388161244f565b60ff60035460081c16611e8557611c4e82612433565b505f838152600660209081526040808320338452909152902091611c719061244f565b611c7a83612691565b670de0b6b3a7640000611c956003845493019283549061251b565b0490611ca7600184019283549061250e565b92611cb86002820194855490612501565b9384611d08575b50670de0b6b3a764000091611cd7915490549061251b565b0490556040519081527f34fcbac0073d7c3d388e51312faf357774904998eeb8fca628b9e6f65ee1cbf760203392a3005b5f90556003546040516370a0823160e01b8152306004820152929060101c6001600160a01b0316602084602481845afa938415611ddd575f94611e51575b5083861115611de8575060035460405163a9059cbb60e01b81523360048201526024810194909452602090849060101c6001600160a01b0316815f816044810103925af1918215611ddd57670de0b6b3a764000093611cd793611dae575b505b915091611cbf565b611dcf9060203d602011611dd6575b611dc781836123df565b810190612a4d565b5087611da4565b503d611dbd565b6040513d5f823e3d90fd5b60405163a9059cbb60e01b8152336004820152602481018790529350602090849060449082905f905af1918215611ddd57670de0b6b3a764000093611cd793611e32575b50611da6565b611e4a9060203d602011611dd657611dc781836123df565b5087611e2c565b9093506020813d602011611e7d575b81611e6d602093836123df565b8101031261030f57519287611d46565b3d9150611e60565b60405162461bcd60e51b815260206004820152600f60248201526e18db185a5b481a5cc81c185d5cd959608a1b6044820152606490fd5b3461030f57604036600319011261030f57611ed56123b3565b6004355f52600660205260405f209060018060a01b03165f52602052606060405f20805490600260018201549101549060405192835260208301526040820152f35b3461030f57604036600319011261030f57611f306123b3565b336001600160a01b03821603611f4c5761051390600435612db9565b63334bd91960e11b5f5260045ffd5b3461030f575f36600319011261030f57602060ff600354166040519015158152f35b3461030f57604036600319011261030f57610513600435611f9c6123b3565b90611fa9610c0e82612489565b612d28565b3461030f57602036600319011261030f57600435611fca6129e4565b611fd7600554821061244f565b611fe660ff60035416156124a7565b611fef81612433565b505f828152600660209081526040808320338452909152812060030180549093829182905b808210612226575b50505f5b61202b84875461250e565b81101561207a5761204561203f8583612501565b876124e8565b509061205181886124e8565b610ebf57826001938203612068575b505001612020565b80548255830154908301558780612060565b508385845f5b8181106121e357505050826120c1575b5060405191825243917f02f25270a4d87bea75db541cdfe559334a275b4a233520ed6c0a2429667cca9460203392a4005b546001600160a01b0316806121af57505f80808085335af16120e1612a1e565b901561216a57805190816120f9575b50505b82612090565b60208061210a938301019101612a4d565b156121165782806120f0565b60405162461bcd60e51b815260206004820152602660248201527f455448207472616e73666572206f7065726174696f6e20646964206e6f7420736044820152651d58d8d9595960d21b6064820152608490fd5b60405162461bcd60e51b815260206004820152601860248201527f455448207472616e736665722063616c6c206661696c656400000000000000006044820152606490fd5b60405163a9059cbb60e01b6020820152336024820152604480820185905281526121de91610a856064836123df565b6120f3565b82548015612212575f1901906121f982856124e8565b929092610ebf575f600184828296550155845501612080565b634e487b7160e01b5f52603160045260245ffd5b90939261223385886124e8565b50600143910154116122775761224d906102e286896124e8565b925f198114612263576001809101940190612014565b634e487b7160e01b5f52601160045260245ffd5b929361201c565b3461030f57602036600319011261030f576020611333600435612489565b3461030f57604036600319011261030f576004356122b86123b3565b906122c6600554821061244f565b5f52600660205260405f209060018060a01b03165f52602052602060405f2054604051908152f35b3461030f575f36600319011261030f576020600154604051908152f35b3461030f575f36600319011261030f576020600554604051908152f35b3461030f575f36600319011261030f57602060405160018152f35b3461030f575f36600319011261030f576020600454604051908152f35b3461030f57602036600319011261030f576004359063ffffffff60e01b821680920361030f57602091637965db0b60e01b81149081156123a2575b5015158152f35b6301ffc9a760e01b1490508361239b565b602435906001600160a01b038216820361030f57565b600435906001600160a01b038216820361030f57565b90601f8019910116810190811067ffffffffffffffff821117610ed257604052565b67ffffffffffffffff8111610ed257601f01601f191660200190565b604090600319011261030f576004359060243590565b6005548110156107dd5760055f52600760205f20910201905f90565b1561245657565b60405162461bcd60e51b815260206004820152600b60248201526a1a5b9d985b1a59081c1a5960aa1b6044820152606490fd5b5f525f8051602061312e833981519152602052600160405f20015490565b156124ae57565b60405162461bcd60e51b81526020600482015260126024820152711dda5d1a191c985dc81a5cc81c185d5cd95960721b6044820152606490fd5b80548210156107dd575f5260205f209060011b01905f90565b9190820180921161226357565b9190820391821161226357565b8181029291811591840414171561226357565b8115612538570490565b634e487b7160e01b5f52601260045260245ffd5b919061255b600554841061244f565b61256483612433565b50925f52600660205260405f209060018060a01b03165f5260205260405f2090600383015492600481015491600282015480821180612651575b6125db575b5050505060026125cf670de0b6b3a76400006125c36125d895855461251b565b0460018401549061250e565b91015490612501565b90565b9160016125ee6125f793612600956127bf565b9101549061251b565b6004549061252e565b90670de0b6b3a7640000820291808304670de0b6b3a7640000149015171561226357670de0b6b3a76400006125c361264a6125d8966126446125cf9560029761252e565b90612501565b95506125a3565b5083151561259e565b1561266157565b60405162461bcd60e51b81526020600482015260086024820152676f766572666c6f7760c01b6044820152606490fd5b61269a81612433565b5090600282018054928343111561278a576126d86126bc6126df9543906127bf565b6001830154909190918281029281159184041417918215150290565b949061265a565b6126f060045480950494151561265a565b6004810154908115159081612734575b5050504390556040519182527ff5d2d72d9b25d6853afd7d0554a113b705234b6a68bb36b7f14366299463241160204393a3565b60039061275b8715670de0b6b3a764000089818102041417936127568561265a565b61265a565b0191670de0b6b3a76400008354921515870202048101908110159061277f8261265a565b0290555f8080612700565b50505050565b6005545f5b8181106127a0575050565b6001906127b0600554821061244f565b6127b981612691565b01612795565b908082116128b8575f548083106128b0575b506001548082116128a8575b508082116128505761280c916127f29161250e565b600254909190918281029281159184041417918215150290565b91901561281557565b60405162461bcd60e51b81526020600482015260136024820152726d756c7469706c696572206f766572666c6f7760681b6044820152606490fd5b60405162461bcd60e51b815260206004820152602a60248201527f656e6420626c6f636b206d7573742062652067726561746572207468616e20736044820152697461727420626c6f636b60b01b6064820152608490fd5b90505f6127dd565b91505f6127d1565b60405162461bcd60e51b815260206004820152600d60248201526c696e76616c696420626c6f636b60981b6044820152606490fd5b156128f457565b60405162461bcd60e51b815260206004820152601d60248201527f696e76616c6964207374616b696e6720746f6b656e20616464726573730000006044820152606490fd5b1561294057565b60405162461bcd60e51b815260206004820152602a60248201527f737461727420626c6f636b206d75737420626520736d616c6c6572207468616e60448201526920656e6420626c6f636b60b01b6064820152608490fd5b1561299f57565b60405162461bcd60e51b815260206004820152601b60248201527f6465706f73697420616d6f756e7420697320746f6f20736d616c6c00000000006044820152606490fd5b60ff7fcd5ed15c6e187e77e9aee88184c21f4f2182ab5827cb3b7e07fbedcd63f033005416612a0f57565b63d93c066560e01b5f5260045ffd5b3d15612a48573d90612a2f82612401565b91612a3d60405193846123df565b82523d5f602084013e565b606090565b9081602091031261030f5751801515810361030f5790565b335f9081527f815c33bd98d444bcaa7dfb99335d415d1e5d00cd15dfa75058f74fb29033f5e9602052604090205460ff1615612a9d57565b63e2517d3f60e01b5f52336004527f589d473ba17c0f47d494622893831497bad25919b9afb8e33e9521b8963fccde60245260445ffd5b5f8181525f8051602061312e8339815191526020908152604080832033845290915290205460ff1615612b045750565b63e2517d3f60e01b5f523360045260245260445ffd5b6001600160a01b0381165f9081527fb7db2dd08fcb62d0c9e08c51941cae53c267786a0b75803fb7960902fc8ef97d602052604090205460ff16612bb1576001600160a01b03165f8181527fb7db2dd08fcb62d0c9e08c51941cae53c267786a0b75803fb7960902fc8ef97d60205260408120805460ff191660011790553391905f805160206130ee8339815191528180a4600190565b505f90565b6001600160a01b0381165f9081527f51ff8df60edaa40cfc24d457ff5b0e39322fe5108aba96bab2b7d4c8da7530a9602052604090205460ff16612bb1576001600160a01b03165f8181527f51ff8df60edaa40cfc24d457ff5b0e39322fe5108aba96bab2b7d4c8da7530a960205260408120805460ff191660011790553391907fcab03bc4dbcc648cd59d6bbe9f848d1e9092f914016aa290ee92e18700d1e6f9905f805160206130ee8339815191529080a4600190565b6001600160a01b0381165f9081527f815c33bd98d444bcaa7dfb99335d415d1e5d00cd15dfa75058f74fb29033f5e9602052604090205460ff16612bb1576001600160a01b03165f8181527f815c33bd98d444bcaa7dfb99335d415d1e5d00cd15dfa75058f74fb29033f5e960205260408120805460ff191660011790553391907f589d473ba17c0f47d494622893831497bad25919b9afb8e33e9521b8963fccde905f805160206130ee8339815191529080a4600190565b5f8181525f8051602061312e833981519152602090815260408083206001600160a01b038616845290915290205460ff16612db3575f8181525f8051602061312e833981519152602090815260408083206001600160a01b0395909516808452949091528120805460ff19166001179055339291905f805160206130ee8339815191529080a4600190565b50505f90565b5f8181525f8051602061312e833981519152602090815260408083206001600160a01b038616845290915290205460ff1615612db3575f8181525f8051602061312e833981519152602090815260408083206001600160a01b0395909516808452949091528120805460ff19169055339291907ff6391f5c32d9c69d2a47ea670b442974b53935d1edc7fd64eb21e047a839171b9080a4600190565b15612e5c57565b60405162461bcd60e51b815260206004820152602660248201527f75736572207374416d6f756e74206d756c206163635243435065725354206f766044820152656572666c6f7760d01b6064820152608490fd5b612eba6001612433565b50335f9081527f3e5fec24aa4dc4e5aee2e025e51e1392c72a2500577559fae9665c6d52bd6a3160205260409020600554919291612efa9060011061244f565b612f046001612691565b805480612fa7575b82612f92575b50600483019283549383850194851094856106565761061c60019693670de0b6b3a764000093612f609389961502905560038654910154909190918281029281159184041417918215150290565b049101556040519081527f90890809c654f11d6e72a28fa60149770a0d11ec6c92319d6ceb2bb0a4ea1a1560203392a3565b828101908110806106b057150281555f612f12565b6003840154670de0b6b3a764000090612fd090838102848104909114841517908115150261061c565b046001830154810390811190811502906107985780612ff0575b50612f0c565b600283019081549081019081108061075357150290555f612fea565b905f602091828151910182855af115611ddd575f513d61305b57506001600160a01b0381163b155b61303b5750565b635274afe760e01b5f9081526001600160a01b0391909116600452602490fd5b60011415613034565b60ff5f8051602061314e8339815191525460401c161561308057565b631afcd79f60e31b5f5260045ffd5b906130b357508051156130a457805190602001fd5b63d6bda27560e01b5f5260045ffd5b815115806130e4575b6130c4575090565b639996b31560e01b5f9081526001600160a01b0391909116600452602490fd5b50803b156130bc56fe2f8788117e7eff1d82e926ec794901d17c78024a50270940304540a733656f0d360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc02dd7bc7dec4dceedda775e58dd541e08a116c6c53815c0bd028192f7b626800f0c57e16840df040f15088dc2f81fe391c3923bec73e23a9662efc9c229c6a00a26469706673582212209b3d5953e1cbc08dafcd279bffffbf77923405908a1e5f2ec7d8c055e14943d464736f6c634300081a0033",
+    "sourceMap": "589:25201:45:-:0;;;;;;;1171:4:17;1163:13;;589:25201:45;;;;;;1163:13:17;589:25201:45;;;;;;;;;;;;;;",
+    "linkReferences": {}
+  },
+  "deployedBytecode": {
+    "object": "0x6080806040526004361015610012575f80fd5b5f3560e01c90816301ffc9a7146123605750806302559004146123435780630522de3c14612328578063081e3eda1461230b578063083c6323146122ee578063115482341461229c578063248a9ca31461227e5780632e1a7d4d14611fae5780632f2ff15d14611f7d5780632f3ffb9f14611f5b57806336568abe14611f1757806337849b3c14611ebc578063379607f514611c0e5780633b82783e14611bd957806341721ab714611baf57806348cd4cb114611b935780634a4ec60914611a915780634ec81af11461186b5780634f1ef286146115b257806351eb05a61461158957806352d1902d146115235780635bb6d007146114825780635c975abb146114415780636155e3de146113aa578063630b5ba11461139257806370ff01731461137557806375b238fc1461133b5780638dbb1e3a1461131a5780638ff095f91461127d57806391d14854146112285780639e2c8a5b1461103a578063a217fddf14610c6b578063a72d5bf41461100e578063ab5e124a14610fe9578063ad3cb1cc14610f8b578063b6d9d91914610d44578063b908afa814610d0a578063bed66c0814610c85578063bfc3ebba14610c6b578063c713aa9414610c18578063d547741f14610be2578063d86c044414610b6f578063de065caa14610ad5578063e2bbb158146108bb578063f35e4a6e14610868578063f5485d32146107f1578063f6326fb314610515578063f80e79d71461047e578063fad07ece1461038f578063fe313112146103135763ff4233571461024d575f80fd5b3461030f57604036600319011261030f576004356102696123b3565b610276600554831061244f565b5f905f925f52600660205260405f209060018060a01b03165f5260205260405f209160035f93019283545b8082106102b8576040848482519182526020820152f35b90926102c484866124e8565b5060014391015411156102f2575b6102ea6001916102e286886124e8565b505490612501565b9301906102a1565b916102ea6103066001926102e287896124e8565b939150506102d2565b5f80fd5b3461030f57602036600319011261030f5760043560055481101561030f5761033c60e091612433565b5060018060a01b0381541690600181015490600281015460038201546004830154916006600585015494015494604051968752602087015260408601526060850152608084015260a083015260c0820152f35b3461030f57606036600319011261030f57602435600435604435801515810361030f576103ba612a65565b6103c7600554831061244f565b821561044357610436575b6103f5826103f060045460016103e786612433565b5001549061250e565b612501565b60045581600161040483612433565b5001557f4b8fa3d6a87cb21d1bf4978bf60628ae358a28ac7f39de1751a481c6dd9576176020600454604051908152a3005b61043e612790565b6103d2565b60405162461bcd60e51b81526020600482015260136024820152721a5b9d985b1a59081c1bdbdb081dd95a59da1d606a1b6044820152606490fd5b3461030f57602036600319011261030f5761051360043561049d6129e4565b6104aa600554821061244f565b6104b381612433565b50905f52600660205260405f2060018060a01b0333165f526020525f61050c6002610501670de0b6b3a76400006104f56040862096600388549101549061251b565b0460018601549061250e565b930192835490612501565b9155612eb0565b005b5f36600319011261030f576105286129e4565b600554156107dd5760055f8190527f036b6384b5eca791c62761152d0c79bb0604c104a5fb6f4eb0703f3154bb3db0805461057c929190610572906001600160a01b0316156128ed565b0154341015612998565b6105855f612433565b50335f9081527f54cdd369e4e8a8515e52ca72ec816c2101831ad1f18bf44102ed171459c9b4f8602052604090206005549091906105c490151561244f565b6105cd5f612691565b8154806106ee575b3461069b575b506004810180543481019081108061065657150290558154600390910154600191670de0b6b3a7640000916106239181810281810490921490151790811515025b9190612e55565b049101555f6040513481527f90890809c654f11d6e72a28fa60149770a0d11ec6c92319d6ceb2bb0a4ea1a1560203392a3005b60405162461bcd60e51b815260206004820152601b60248201527f706f6f6c207374546f6b656e416d6f756e74206f766572666c6f7700000000006044820152606490fd5b348101908110806106b05715028255826105db565b60405162461bcd60e51b815260206004820152601660248201527575736572207374416d6f756e74206f766572666c6f7760501b6044820152606490fd5b6003820154670de0b6b3a76400009061071790838102848104909114841517908115150261061c565b046001840154810390811190811502906107985780610737575b506105d5565b6002840190815490810190811080610753571502905583610731565b60405162461bcd60e51b815260206004820152601860248201527f757365722070656e64696e67524343206f766572666c6f7700000000000000006044820152606490fd5b60405162461bcd60e51b815260206004820152601e60248201527f6163635354207375622066696e6973686564524343206f766572666c6f7700006044820152606490fd5b634e487b7160e01b5f52603260045260245ffd5b3461030f57602036600319011261030f5761080a6123c9565b610812612a65565b6003805462010000600160b01b031916601092831b62010000600160b01b03161790819055901c6001600160a01b03167f153aae53b92218044bd5f43922617c6b253e50ac98a41b44c3acb5625ded34885f80a2005b3461030f57602036600319011261030f57600435610884612a65565b610892600154821115612939565b805f557f63b90b79f11a0f132bcb2c4a4ddd44abda45c1308a83b2919318df7f5f8b7be45f80a2005b3461030f576108c93661241d565b6108d16129e4565b6108de600554831061244f565b8115610a90576108ed82612433565b506108fd60058201548311612998565b8115159081610a46575b5061091183612433565b50835f52600660205260405f2060018060a01b0333165f5260205260405f209161093e600554861061244f565b61094785612691565b825490816109e1575b6109cc575b506004810180548481019081108061065657150290558154600390910154600191670de0b6b3a76400009161099a91818102818104909214901517908115150261061c565b049101556040519081527f90890809c654f11d6e72a28fa60149770a0d11ec6c92319d6ceb2bb0a4ea1a1560203392a3005b838101908110806106b0571502825584610955565b6003830154670de0b6b3a764000090610a0a90848102858104909114851517908115150261061c565b046001850154810390811190811502906107985780610a2a575b50610950565b6002850190815490810190811080610753571502905586610a24565b546040516323b872dd60e01b602082015233602482015230604482015260648082018590528152610a8a916001600160a01b0316610a856084836123df565b61300c565b83610907565b60405162461bcd60e51b815260206004820152601f60248201527f6465706f736974206e6f7420737570706f727420455448207374616b696e67006044820152606490fd5b3461030f575f36600319011261030f57610aed612a65565b60035460ff8160081c1615610b2a5761ff0019166003557fe72cb12952f056e3e7496019725f20a13108ca420f67f1ee9c9cdab73fb8ce855f80a1005b60405162461bcd60e51b815260206004820152601f60248201527f636c61696d20686173206265656e20616c726561647920756e706175736564006044820152606490fd5b3461030f57606036600319011261030f57604435602435600435610b91612a65565b610b9e600554821061244f565b816005610baa83612433565b500155826006610bb983612433565b5001557f30dffdedaa3e3b4849298233f7cd71d229956e875ab09270498c96b7cf9181fd5f80a4005b3461030f57604036600319011261030f57610513600435610c016123b3565b90610c13610c0e82612489565b612ad4565b612db9565b3461030f57602036600319011261030f57600435610c34612a65565b610c41815f541115612939565b806001557f1132c5baccb51da3d049fabc819697dc845fa224ad59d9b555507d6446b408505f80a2005b3461030f575f36600319011261030f5760206040515f8152f35b3461030f57602036600319011261030f57600435610ca1612a65565b8015610cd157806002557f4c70925b625536dd633f6bd2d615c67fddc2e7c63c31164047a981a0df3fee545f80a2005b60405162461bcd60e51b815260206004820152601160248201527034b73b30b634b2103830b930b6b2ba32b960791b6044820152606490fd5b3461030f575f36600319011261030f5760206040517fcab03bc4dbcc648cd59d6bbe9f848d1e9092f914016aa290ee92e18700d1e6f98152f35b3461030f5760a036600319011261030f57610d5d6123c9565b60243560443560643592608435801515810361030f57610d7b612a65565b60055415610f7357610d976001600160a01b03831615156128ed565b8415610f2e57600154431015610ef957610eec575b5f548043115f14610ee6575043935b610dc784600454612501565b6004556040519160e0830183811067ffffffffffffffff821117610ed25760405260018060a01b0316928383526020830191858352604084019387855260608101905f8252608081015f815260a0820185815260c0830191858352600554600160401b811015610ed257806001610e419201600555612433565b959095610ebf577f0fa296fce13e7a0e622b3a892e66220c248337289483a3cfa4130cde0caa13469960409960069660018060a01b039051166bffffffffffffffffffffffff60a01b8954161788555160018801555160028701555160038601555160048501555160058401555191015582519182526020820152a4005b634e487b7160e01b5f525f60045260245ffd5b634e487b7160e01b5f52604160045260245ffd5b93610dbb565b610ef4612790565b610dac565b60405162461bcd60e51b815260206004820152600d60248201526c105b1c9958591e48195b991959609a1b6044820152606490fd5b60405162461bcd60e51b815260206004820152601e60248201527f696e76616c6964207769746864726177206c6f636b656420626c6f636b7300006044820152606490fd5b610f866001600160a01b038316156128ed565b610d97565b3461030f575f36600319011261030f576040805190610faa81836123df565b600582526020820191640352e302e360dc1b83528151928391602083525180918160208501528484015e5f828201840152601f01601f19168101030190f35b3461030f575f36600319011261030f57602060ff60035460081c166040519015158152f35b3461030f575f36600319011261030f5760035460405160109190911c6001600160a01b03168152602090f35b3461030f576110483661241d565b6110506129e4565b600554821061105e8161244f565b61106d60ff60035416156124a7565b61107683612433565b50835f52600660205260405f2060018060a01b0333165f5260205260405f2091838354106111e4576110a79061244f565b6110b084612691565b815491600382019184670de0b6b3a76400006110cd85548761251b565b04946110df600185019687549061250e565b806111cd575b5081611147575b505091611116916004670de0b6b3a7640000940161110b87825461250e565b90555490549061251b565b0490556040519081527fc80277265097707f6f12a4ac4c09d46c9926e2eea2536f63616cb04d9fcad7d660203392a3005b906111549194929461250e565b82556003820191611169600685015443612501565b604051936040850185811067ffffffffffffffff821117610ed257604052878552602085019182528054600160401b811015610ed2576111ae916001820181556124e8565b959095610ebf57935185555160019094019390935591908460046110ec565b6111dc60028601918254612501565b9055886110e5565b606460405162461bcd60e51b815260206004820152602060248201527f4e6f7420656e6f756768207374616b696e6720746f6b656e2062616c616e63656044820152fd5b3461030f57604036600319011261030f576112416123b3565b6004355f525f8051602061312e83398151915260205260405f209060018060a01b03165f52602052602060ff60405f2054166040519015158152f35b3461030f575f36600319011261030f57611295612a65565b60035460ff8160081c166112d55761ff001916610100176003557f6d73d6b34c378ab3bf6630206d60b7882801b91d03ee20d016ff0d5054db81e15f80a1005b60405162461bcd60e51b815260206004820152601d60248201527f636c61696d20686173206265656e20616c7265616479207061757365640000006044820152606490fd5b3461030f57602061133361132d3661241d565b906127bf565b604051908152f35b3461030f575f36600319011261030f5760206040517f589d473ba17c0f47d494622893831497bad25919b9afb8e33e9521b8963fccde8152f35b3461030f575f36600319011261030f576020600254604051908152f35b3461030f575f36600319011261030f57610513612790565b3461030f575f36600319011261030f576113c2612a65565b60035460ff81166113fd5760ff19166001176003557f8099f593a6aaecd68b6494933cd71f703376ac3975be83692e1b7d800abf68375f80a1005b606460405162461bcd60e51b815260206004820152602060248201527f776974686472617720686173206265656e20616c7265616479207061757365646044820152fd5b3461030f575f36600319011261030f57602060ff7fcd5ed15c6e187e77e9aee88184c21f4f2182ab5827cb3b7e07fbedcd63f0330054166040519015158152f35b3461030f575f36600319011261030f5761149a612a65565b60035460ff8116156114d35760ff19166003557f1c84bcaead48b692cc46b9b12e9a068951a59c99a2e2bf10b00b60b403cf12e25f80a1005b60405162461bcd60e51b815260206004820152602260248201527f776974686472617720686173206265656e20616c726561647920756e70617573604482015261195960f21b6064820152608490fd5b3461030f575f36600319011261030f577f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316300361157a5760206040515f8051602061310e8339815191528152f35b63703e46dd60e11b5f5260045ffd5b3461030f57602036600319011261030f576105136004356115ad600554821061244f565b612691565b604036600319011261030f576115c66123c9565b6024359067ffffffffffffffff821161030f573660238301121561030f578160040135906115f382612401565b9161160160405193846123df565b8083526020830193366024838301011161030f57815f926024602093018737840101526001600160a01b037f000000000000000000000000000000000000000000000000000000000000000016308114908115611849575b5061157a57335f9081527f51ff8df60edaa40cfc24d457ff5b0e39322fe5108aba96bab2b7d4c8da7530a9602052604090205460ff1615611812576001600160a01b0381169283156117cd576040516352d1902d60e01b8152602081600481885afa5f9181611799575b506116db5784634c9c8ce360e01b5f5260045260245ffd5b805f8051602061310e8339815191528692036117875750823b15611775575f8051602061310e83398151915280546001600160a01b031916821790557fbc7cd75a20ee27fd9adebab32041f755214dbc6bffa90cc0225b39da2e5c2d3b5f80a282511561175c575f8091610513945190845af4611756612a1e565b9161308f565b5050503461176657005b63b398979f60e01b5f5260045ffd5b634c9c8ce360e01b5f5260045260245ffd5b632a87526960e21b5f5260045260245ffd5b9091506020813d6020116117c5575b816117b5602093836123df565b8101031261030f575190866116c3565b3d91506117a8565b60405162461bcd60e51b815260206004820152601e60248201527f496e76616c696420696d706c656d656e746174696f6e206164647265737300006044820152606490fd5b63e2517d3f60e01b5f52336004527fcab03bc4dbcc648cd59d6bbe9f848d1e9092f914016aa290ee92e18700d1e6f960245260445ffd5b5f8051602061310e833981519152546001600160a01b03161415905084611659565b3461030f57608036600319011261030f576118846123c9565b60243590604435606435905f8051602061314e833981519152549260ff8460401c16159367ffffffffffffffff811680159081611a89575b6001149081611a7f575b159081611a76575b50611a675767ffffffffffffffff1981166001175f8051602061314e8339815191525584611a3b575b508185111580611a32575b156119f85761190f613064565b611917613064565b61192033612b1a565b5061192a33612bb6565b5061193433612c6f565b5061193d612a65565b6003805462010000600160b01b031916601092831b62010000600160b01b0316179081905560405195911c6001600160a01b03167f153aae53b92218044bd5f43922617c6b253e50ac98a41b44c3acb5625ded34885f80a25f556001556002556119a357005b60207fc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d29168ff0000000000000000195f8051602061314e83398151915254165f8051602061314e8339815191525560018152a1005b60405162461bcd60e51b8152602060048201526012602482015271696e76616c696420706172616d657465727360701b6044820152606490fd5b50821515611902565b68ffffffffffffffffff191668010000000000000001175f8051602061314e83398151915255856118f7565b63f92ee8a960e01b5f5260045ffd5b905015876118ce565b303b1591506118c6565b8691506118bc565b3461030f57604036600319011261030f57600435611aad6123b3565b611ab56129e4565b611abd612a65565b611aca600554831061244f565b611ad382612433565b50825f52600660205260405f2060018060a01b0383165f5260205260405f2080548015611b4e5761050c6002610501670de0b6b3a76400006104f55f956003611b1e9901549061251b565b6001600160a01b0316907f576ec3b360f140d87afea4d5a33ad02de474575ed2072856aed14eacde0d03db5f80a3005b60405162461bcd60e51b815260206004820152601c60248201527f696e76616c69642072657374616b652075736572206163636f756e74000000006044820152606490fd5b3461030f575f36600319011261030f5760205f54604051908152f35b3461030f57606036600319011261030f576020611333611bcd6123b3565b6044359060043561254c565b3461030f57604036600319011261030f576020611333600435611bfa6123b3565b611c07600554831061244f565b439161254c565b3461030f57602036600319011261030f57600435611c2a6129e4565b6005548110611c388161244f565b60ff60035460081c16611e8557611c4e82612433565b505f838152600660209081526040808320338452909152902091611c719061244f565b611c7a83612691565b670de0b6b3a7640000611c956003845493019283549061251b565b0490611ca7600184019283549061250e565b92611cb86002820194855490612501565b9384611d08575b50670de0b6b3a764000091611cd7915490549061251b565b0490556040519081527f34fcbac0073d7c3d388e51312faf357774904998eeb8fca628b9e6f65ee1cbf760203392a3005b5f90556003546040516370a0823160e01b8152306004820152929060101c6001600160a01b0316602084602481845afa938415611ddd575f94611e51575b5083861115611de8575060035460405163a9059cbb60e01b81523360048201526024810194909452602090849060101c6001600160a01b0316815f816044810103925af1918215611ddd57670de0b6b3a764000093611cd793611dae575b505b915091611cbf565b611dcf9060203d602011611dd6575b611dc781836123df565b810190612a4d565b5087611da4565b503d611dbd565b6040513d5f823e3d90fd5b60405163a9059cbb60e01b8152336004820152602481018790529350602090849060449082905f905af1918215611ddd57670de0b6b3a764000093611cd793611e32575b50611da6565b611e4a9060203d602011611dd657611dc781836123df565b5087611e2c565b9093506020813d602011611e7d575b81611e6d602093836123df565b8101031261030f57519287611d46565b3d9150611e60565b60405162461bcd60e51b815260206004820152600f60248201526e18db185a5b481a5cc81c185d5cd959608a1b6044820152606490fd5b3461030f57604036600319011261030f57611ed56123b3565b6004355f52600660205260405f209060018060a01b03165f52602052606060405f20805490600260018201549101549060405192835260208301526040820152f35b3461030f57604036600319011261030f57611f306123b3565b336001600160a01b03821603611f4c5761051390600435612db9565b63334bd91960e11b5f5260045ffd5b3461030f575f36600319011261030f57602060ff600354166040519015158152f35b3461030f57604036600319011261030f57610513600435611f9c6123b3565b90611fa9610c0e82612489565b612d28565b3461030f57602036600319011261030f57600435611fca6129e4565b611fd7600554821061244f565b611fe660ff60035416156124a7565b611fef81612433565b505f828152600660209081526040808320338452909152812060030180549093829182905b808210612226575b50505f5b61202b84875461250e565b81101561207a5761204561203f8583612501565b876124e8565b509061205181886124e8565b610ebf57826001938203612068575b505001612020565b80548255830154908301558780612060565b508385845f5b8181106121e357505050826120c1575b5060405191825243917f02f25270a4d87bea75db541cdfe559334a275b4a233520ed6c0a2429667cca9460203392a4005b546001600160a01b0316806121af57505f80808085335af16120e1612a1e565b901561216a57805190816120f9575b50505b82612090565b60208061210a938301019101612a4d565b156121165782806120f0565b60405162461bcd60e51b815260206004820152602660248201527f455448207472616e73666572206f7065726174696f6e20646964206e6f7420736044820152651d58d8d9595960d21b6064820152608490fd5b60405162461bcd60e51b815260206004820152601860248201527f455448207472616e736665722063616c6c206661696c656400000000000000006044820152606490fd5b60405163a9059cbb60e01b6020820152336024820152604480820185905281526121de91610a856064836123df565b6120f3565b82548015612212575f1901906121f982856124e8565b929092610ebf575f600184828296550155845501612080565b634e487b7160e01b5f52603160045260245ffd5b90939261223385886124e8565b50600143910154116122775761224d906102e286896124e8565b925f198114612263576001809101940190612014565b634e487b7160e01b5f52601160045260245ffd5b929361201c565b3461030f57602036600319011261030f576020611333600435612489565b3461030f57604036600319011261030f576004356122b86123b3565b906122c6600554821061244f565b5f52600660205260405f209060018060a01b03165f52602052602060405f2054604051908152f35b3461030f575f36600319011261030f576020600154604051908152f35b3461030f575f36600319011261030f576020600554604051908152f35b3461030f575f36600319011261030f57602060405160018152f35b3461030f575f36600319011261030f576020600454604051908152f35b3461030f57602036600319011261030f576004359063ffffffff60e01b821680920361030f57602091637965db0b60e01b81149081156123a2575b5015158152f35b6301ffc9a760e01b1490508361239b565b602435906001600160a01b038216820361030f57565b600435906001600160a01b038216820361030f57565b90601f8019910116810190811067ffffffffffffffff821117610ed257604052565b67ffffffffffffffff8111610ed257601f01601f191660200190565b604090600319011261030f576004359060243590565b6005548110156107dd5760055f52600760205f20910201905f90565b1561245657565b60405162461bcd60e51b815260206004820152600b60248201526a1a5b9d985b1a59081c1a5960aa1b6044820152606490fd5b5f525f8051602061312e833981519152602052600160405f20015490565b156124ae57565b60405162461bcd60e51b81526020600482015260126024820152711dda5d1a191c985dc81a5cc81c185d5cd95960721b6044820152606490fd5b80548210156107dd575f5260205f209060011b01905f90565b9190820180921161226357565b9190820391821161226357565b8181029291811591840414171561226357565b8115612538570490565b634e487b7160e01b5f52601260045260245ffd5b919061255b600554841061244f565b61256483612433565b50925f52600660205260405f209060018060a01b03165f5260205260405f2090600383015492600481015491600282015480821180612651575b6125db575b5050505060026125cf670de0b6b3a76400006125c36125d895855461251b565b0460018401549061250e565b91015490612501565b90565b9160016125ee6125f793612600956127bf565b9101549061251b565b6004549061252e565b90670de0b6b3a7640000820291808304670de0b6b3a7640000149015171561226357670de0b6b3a76400006125c361264a6125d8966126446125cf9560029761252e565b90612501565b95506125a3565b5083151561259e565b1561266157565b60405162461bcd60e51b81526020600482015260086024820152676f766572666c6f7760c01b6044820152606490fd5b61269a81612433565b5090600282018054928343111561278a576126d86126bc6126df9543906127bf565b6001830154909190918281029281159184041417918215150290565b949061265a565b6126f060045480950494151561265a565b6004810154908115159081612734575b5050504390556040519182527ff5d2d72d9b25d6853afd7d0554a113b705234b6a68bb36b7f14366299463241160204393a3565b60039061275b8715670de0b6b3a764000089818102041417936127568561265a565b61265a565b0191670de0b6b3a76400008354921515870202048101908110159061277f8261265a565b0290555f8080612700565b50505050565b6005545f5b8181106127a0575050565b6001906127b0600554821061244f565b6127b981612691565b01612795565b908082116128b8575f548083106128b0575b506001548082116128a8575b508082116128505761280c916127f29161250e565b600254909190918281029281159184041417918215150290565b91901561281557565b60405162461bcd60e51b81526020600482015260136024820152726d756c7469706c696572206f766572666c6f7760681b6044820152606490fd5b60405162461bcd60e51b815260206004820152602a60248201527f656e6420626c6f636b206d7573742062652067726561746572207468616e20736044820152697461727420626c6f636b60b01b6064820152608490fd5b90505f6127dd565b91505f6127d1565b60405162461bcd60e51b815260206004820152600d60248201526c696e76616c696420626c6f636b60981b6044820152606490fd5b156128f457565b60405162461bcd60e51b815260206004820152601d60248201527f696e76616c6964207374616b696e6720746f6b656e20616464726573730000006044820152606490fd5b1561294057565b60405162461bcd60e51b815260206004820152602a60248201527f737461727420626c6f636b206d75737420626520736d616c6c6572207468616e60448201526920656e6420626c6f636b60b01b6064820152608490fd5b1561299f57565b60405162461bcd60e51b815260206004820152601b60248201527f6465706f73697420616d6f756e7420697320746f6f20736d616c6c00000000006044820152606490fd5b60ff7fcd5ed15c6e187e77e9aee88184c21f4f2182ab5827cb3b7e07fbedcd63f033005416612a0f57565b63d93c066560e01b5f5260045ffd5b3d15612a48573d90612a2f82612401565b91612a3d60405193846123df565b82523d5f602084013e565b606090565b9081602091031261030f5751801515810361030f5790565b335f9081527f815c33bd98d444bcaa7dfb99335d415d1e5d00cd15dfa75058f74fb29033f5e9602052604090205460ff1615612a9d57565b63e2517d3f60e01b5f52336004527f589d473ba17c0f47d494622893831497bad25919b9afb8e33e9521b8963fccde60245260445ffd5b5f8181525f8051602061312e8339815191526020908152604080832033845290915290205460ff1615612b045750565b63e2517d3f60e01b5f523360045260245260445ffd5b6001600160a01b0381165f9081527fb7db2dd08fcb62d0c9e08c51941cae53c267786a0b75803fb7960902fc8ef97d602052604090205460ff16612bb1576001600160a01b03165f8181527fb7db2dd08fcb62d0c9e08c51941cae53c267786a0b75803fb7960902fc8ef97d60205260408120805460ff191660011790553391905f805160206130ee8339815191528180a4600190565b505f90565b6001600160a01b0381165f9081527f51ff8df60edaa40cfc24d457ff5b0e39322fe5108aba96bab2b7d4c8da7530a9602052604090205460ff16612bb1576001600160a01b03165f8181527f51ff8df60edaa40cfc24d457ff5b0e39322fe5108aba96bab2b7d4c8da7530a960205260408120805460ff191660011790553391907fcab03bc4dbcc648cd59d6bbe9f848d1e9092f914016aa290ee92e18700d1e6f9905f805160206130ee8339815191529080a4600190565b6001600160a01b0381165f9081527f815c33bd98d444bcaa7dfb99335d415d1e5d00cd15dfa75058f74fb29033f5e9602052604090205460ff16612bb1576001600160a01b03165f8181527f815c33bd98d444bcaa7dfb99335d415d1e5d00cd15dfa75058f74fb29033f5e960205260408120805460ff191660011790553391907f589d473ba17c0f47d494622893831497bad25919b9afb8e33e9521b8963fccde905f805160206130ee8339815191529080a4600190565b5f8181525f8051602061312e833981519152602090815260408083206001600160a01b038616845290915290205460ff16612db3575f8181525f8051602061312e833981519152602090815260408083206001600160a01b0395909516808452949091528120805460ff19166001179055339291905f805160206130ee8339815191529080a4600190565b50505f90565b5f8181525f8051602061312e833981519152602090815260408083206001600160a01b038616845290915290205460ff1615612db3575f8181525f8051602061312e833981519152602090815260408083206001600160a01b0395909516808452949091528120805460ff19169055339291907ff6391f5c32d9c69d2a47ea670b442974b53935d1edc7fd64eb21e047a839171b9080a4600190565b15612e5c57565b60405162461bcd60e51b815260206004820152602660248201527f75736572207374416d6f756e74206d756c206163635243435065725354206f766044820152656572666c6f7760d01b6064820152608490fd5b612eba6001612433565b50335f9081527f3e5fec24aa4dc4e5aee2e025e51e1392c72a2500577559fae9665c6d52bd6a3160205260409020600554919291612efa9060011061244f565b612f046001612691565b805480612fa7575b82612f92575b50600483019283549383850194851094856106565761061c60019693670de0b6b3a764000093612f609389961502905560038654910154909190918281029281159184041417918215150290565b049101556040519081527f90890809c654f11d6e72a28fa60149770a0d11ec6c92319d6ceb2bb0a4ea1a1560203392a3565b828101908110806106b057150281555f612f12565b6003840154670de0b6b3a764000090612fd090838102848104909114841517908115150261061c565b046001830154810390811190811502906107985780612ff0575b50612f0c565b600283019081549081019081108061075357150290555f612fea565b905f602091828151910182855af115611ddd575f513d61305b57506001600160a01b0381163b155b61303b5750565b635274afe760e01b5f9081526001600160a01b0391909116600452602490fd5b60011415613034565b60ff5f8051602061314e8339815191525460401c161561308057565b631afcd79f60e31b5f5260045ffd5b906130b357508051156130a457805190602001fd5b63d6bda27560e01b5f5260045ffd5b815115806130e4575b6130c4575090565b639996b31560e01b5f9081526001600160a01b0391909116600452602490fd5b50803b156130bc56fe2f8788117e7eff1d82e926ec794901d17c78024a50270940304540a733656f0d360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc02dd7bc7dec4dceedda775e58dd541e08a116c6c53815c0bd028192f7b626800f0c57e16840df040f15088dc2f81fe391c3923bec73e23a9662efc9c229c6a00a26469706673582212209b3d5953e1cbc08dafcd279bffffbf77923405908a1e5f2ec7d8c055e14943d464736f6c634300081a0033",
+    "sourceMap": "589:25201:45:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;:::i;:::-;5163:42;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;589:25201;14432:609;589:25201;;;;14664:4;589:25201;;;;;14664:17;589:25201;;;;;;;;;;;;;14697:13;14716:14;589:25201;14716:14;;589:25201;;;14712:25;;;;;;589:25201;;;;;;;;;;;;;14739:3;14762:17;;;;;;:::i;:::-;14796:12;589:25201;14796:12;14762:30;;589:25201;14762:46;;14758:197;;14739:3;14984:40;589:25201;15000:17;;;;;:::i;:::-;589:25201;;14984:40;;:::i;:::-;14739:3;589:25201;14697:13;;;14758:197;14916:17;14984:40;14872:68;589:25201;14916:17;;;;;:::i;14872:68::-;14758:197;;;;;;589:25201;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;3327:18;589:25201;3327:18;;;;;;589:25201;3327:18;;:::i;:::-;589:25201;;;;;;;;;3327:18;589:25201;3327:18;;589:25201;3327:18;;;;589:25201;3327:18;;;589:25201;;3327:18;;589:25201;3327:18;;;;;589:25201;3327:18;;589:25201;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;;;;;;;;;3202:4:15;;:::i;:::-;5163:42:45;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;11504:15;;589:25201;;11554:59;;589:25201;11641:53;589:25201;11641:39;589:25201;;;11659:10;;;:::i;:::-;:21;;589:25201;11641:39;;:::i;:::-;:53;:::i;:::-;589:25201;;11704:10;589:25201;11704:10;;;:::i;:::-;:21;;589:25201;11755:49;589:25201;;;;;;;;11755:49;589:25201;11554:59;;;:::i;:::-;;;589:25201;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;21767:11;589:25201;;1944:72:19;;:::i;:::-;5163:42:45;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;21488:10;;;:::i;:::-;589:25201;;;;21529:4;589:25201;;;;;;;;;;21540:10;589:25201;-1:-1:-1;589:25201:45;;;;21584:123;21691:16;21584:92;21636:7;21585:34;589:25201;;;;21602:17;589:25201;;21602:17;;589:25201;21585:34;;:::i;:::-;589:25201;;21659:17;;589:25201;21584:92;;:::i;:::-;21691:16;;589:25201;;;21584:123;;:::i;:::-;589:25201;;21767:11;:::i;:::-;589:25201;;;;-1:-1:-1;;589:25201:45;;;;1944:72:19;;:::i;:::-;16790:4:45;589:25201;;;;16790:4;589:25201;;;;;;;16973:107;;16790:4;589:25201;16813:112;;-1:-1:-1;;;;;589:25201:45;16834:36;16813:112;:::i;:::-;17005:22;589:25201;16954:9;16994:33;;16973:107;:::i;:::-;22767:10;589:25201;22767:10;:::i;:::-;-1:-1:-1;22819:10:45;589:25201;;;;;;;;;;16790:4;589:25201;;;;5163:42;;5171:18;;5163:42;:::i;:::-;5215:1;589:25201;5215:1;:::i;:::-;589:25201;;22872:18;22868:895;;589:25201;16954:9;23773:204;;589:25201;24028:19;589:25201;24028:19;;589:25201;;16954:9;589:25201;;1859:6:42;;;589:25201:45;;;1859:6:42;589:25201:45;;;;;24355:17;;;;589:25201;3155:5:42;;24507:7:45;;24392:59;;589:25201;;;2570:213:42;;;;;;;;;;34863:71:43;;;589:25201:45;24320:62;24392:59;;;:::i;:::-;3174:152:42;24589:17:45;;589:25201;;;;16954:9;589:25201;;24636:34;589:25201;22819:10;24636:34;;589:25201;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;23773:204;16954:9;589:25201;;1859:6:42;;;589:25201:45;;;1859:6:42;589:25201:45;;;23773:204;;;589:25201;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;22868:895;23060:17;;;589:25201;23211:7;;23105:59;;589:25201;;;2570:213:42;;;;;;;;;;34863:71:43;;;589:25201:45;23021:70;2414:482:42;23105:59:45;3174:152:42;3155:5;23364:17:45;;589:25201;;;2218:6:42;;;;;;589:25201:45;;;;23479:15;23475:278;;22868:895;;;;23475:278;23553:16;;;589:25201;;;;;;1859:6:42;;;589:25201:45;;;1859:6:42;589:25201:45;;;23475:278;;;589:25201;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;3202:4:15;;:::i;:::-;6643:10:45;589:25201;;-1:-1:-1;;;;;;589:25201:45;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;-1:-1:-1;;;;;589:25201:45;6669:11;-1:-1:-1;;6669:11:45;589:25201;;;;;;;-1:-1:-1;;589:25201:45;;;;;;3202:4:15;;:::i;:::-;7943:112:45;589:25201;;7964:23;;;7943:112;:::i;:::-;589:25201;;;8106:26;589:25201;8106:26;;589:25201;;;;;;;;:::i;:::-;1944:72:19;;:::i;:::-;5163:42:45;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;17567:9;;589:25201;;17643:10;;;:::i;:::-;17694:22;17663:106;5178:4;17694:22;;589:25201;17684:32;;17663:106;:::i;:::-;17784:11;;;17780:185;;;;589:25201;22767:10;;;;:::i;:::-;589:25201;;;;22808:4;589:25201;;;;;;;;;;22819:10;589:25201;-1:-1:-1;589:25201:45;;;;-1:-1:-1;589:25201:45;;5163:42;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;5215:1;;;:::i;:::-;589:25201;;22872:18;;22868:895;;589:25201;23773:204;;589:25201;24028:19;589:25201;24028:19;;589:25201;;;;;1859:6:42;;;589:25201:45;;;1859:6:42;589:25201:45;;;;;24355:17;;;;589:25201;3155:5:42;;24507:7:45;;24392:59;;589:25201;;;2570:213:42;;;;;;;;;;34863:71:43;;;589:25201:45;24320:62;2414:482:42;24392:59:45;3174:152:42;24589:17:45;;589:25201;;;;;;24636:34;589:25201;22819:10;24636:34;;589:25201;23773:204;589:25201;;;1859:6:42;;;589:25201:45;;;1859:6:42;589:25201:45;;;23773:204;;;22868:895;23060:17;;;589:25201;23211:7;;23105:59;;589:25201;;;2570:213:42;;;;;;;;;;34863:71:43;;;589:25201:45;23021:70;2414:482:42;23105:59:45;3174:152:42;3155:5;23364:17:45;;589:25201;;;2218:6:42;;;;;;589:25201:45;;;;23479:15;23475:278;;22868:895;;;;23475:278;23553:16;;;589:25201;;;;;;1859:6:42;;;589:25201:45;;;1859:6:42;589:25201:45;;;23475:278;;;17780:185;589:25201;;;-1:-1:-1;;;1745:53:35;;;;17874:10:45;1745:53:35;;;589:25201:45;17910:4;589:25201;;;;;;;;;;;1745:53:35;;;;-1:-1:-1;;;;;589:25201:45;1745:53:35;;589:25201:45;1745:53:35;:::i;:::-;;:::i;:::-;17780:185:45;;;589:25201;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;3202:4:15;;:::i;:::-;7653:11:45;589:25201;;;;;;;;;-1:-1:-1;;589:25201:45;7653:11;589:25201;7746:14;589:25201;;7746:14;589:25201;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;;3202:4:15;;:::i;:::-;5163:42:45;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;11045:10;5178:4;11045:10;;;:::i;:::-;:27;;589:25201;11102:10;:30;:10;;;:::i;:::-;:30;;589:25201;11171:61;589:25201;11171:61;;589:25201;;;;;;;-1:-1:-1;;589:25201:45;;;;5767:26:15;589:25201:45;;;;:::i;:::-;5737:18:15;3202:4;5737:18;;;:::i;:::-;3202:4;:::i;:::-;5767:26;:::i;589:25201:45:-;;;;;;-1:-1:-1;;589:25201:45;;;;;;3202:4:15;;:::i;:::-;8309:112:45;589:25201;;;8330:23;;8309:112;:::i;:::-;589:25201;;;8468:22;589:25201;8468:22;;589:25201;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;3202:4:15;;:::i;:::-;8695:16:45;;589:25201;;;8744:26;589:25201;8786:28;589:25201;8786:28;;589:25201;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;1003:25;589:25201;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;3202:4:15;;:::i;:::-;9353::45;589:25201;9353:15;:4;;9384:119;-1:-1:-1;;;;;589:25201:45;;9409:31;;9384:119;:::i;:::-;9804:24;;589:25201;;;;9881:12;:23;589:25201;;;9933:59;;9349:315;589:25201;;9881:12;;10028:25;:77;:25;;;9881:12;;10028:77;;10133:29;589:25201;;;10133:29;:::i;:::-;589:25201;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;10196:338;;589:25201;;;;;10196:338;;589:25201;;;;;10196:338;;589:25201;;;;;10196:338;;589:25201;;;;10196:338;;589:25201;;;10196:338;;;589:25201;;;;9353:4;589:25201;-1:-1:-1;;;589:25201:45;;;;;;;;;;9353:4;589:25201;;:::i;:::-;;;;;;10560:165;589:25201;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;9353:4;589:25201;;;;;;;;;;;;;;;;10560:165;589:25201;;;;;;;;;;;;;;;;;;;;;;;;;10028:77;;;;9933:59;;;:::i;:::-;;;589:25201;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;9349:315;9534:119;-1:-1:-1;;;;;589:25201:45;;9559:31;9534:119;:::i;:::-;9349:315;;589:25201;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;;;;:::i;:::-;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;3169:23;589:25201;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;3216:17;589:25201;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;:::i;:::-;1944:72:19;;:::i;:::-;5178:4:45;589:25201;5171:18;;5163:42;;;:::i;:::-;5376:46;589:25201;5385:14;589:25201;;5384:15;5376:46;:::i;:::-;18358:10;;;:::i;:::-;589:25201;;;;18399:4;589:25201;;;;;;;;;;18410:10;589:25201;-1:-1:-1;589:25201:45;;;;-1:-1:-1;589:25201:45;;;;;18440:25;589:25201;;5163:42;;;:::i;:::-;5215:1;;;:::i;:::-;589:25201;;18580:17;5385:14;18580:17;;589:25201;;18614:7;18563:34;589:25201;;18563:34;;:::i;:::-;589:25201;18637:17;18562:92;18637:17;;;589:25201;;;18562:92;;:::i;:::-;18669:15;18665:95;;589:25201;18774:11;;18770:295;;589:25201;19097:19;;;19157:34;19097:19;589:25201;18614:7;19097:19;;:29;589:25201;;;19097:29;:::i;:::-;589:25201;;;;;19157:34;;:::i;:::-;589:25201;;;;;;;;19220:41;589:25201;18410:10;19220:41;;589:25201;18770:295;18818:24;;;;;;;:::i;:::-;589:25201;;5385:14;18856;;18996:25;18981:40;18399:4;18996:25;;589:25201;18981:12;:40;:::i;:::-;589:25201;;;;;;;;;;;;;;;;;;;;;18893:147;;589:25201;;;;;-1:-1:-1;;;589:25201:45;;;;;;;18637:17;589:25201;;;;;:::i;:::-;;;;;;;;;;;18637:17;589:25201;;;;;;;18770:295;;;589:25201;18770:295;;18665:95;18719:30;:16;;;589:25201;;;18719:30;:::i;:::-;589:25201;;18665:95;;;589:25201;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;;;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;;3901:31:15;589:25201:45;;;;;;-1:-1:-1;589:25201:45;;;;;;-1:-1:-1;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;3202:4:15;;:::i;:::-;7393:11:45;589:25201;;;;;;;;-1:-1:-1;;589:25201:45;;;7393:11;589:25201;7483:12;589:25201;;7483:12;589:25201;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;:::i;:::-;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;935:23;589:25201;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;3037:26;589:25201;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;;;;;;-1:-1:-1;;589:25201:45;;;;3202:4:15;;:::i;:::-;6841:14:45;589:25201;;;;;;-1:-1:-1;;589:25201:45;6920:4;589:25201;6841:14;589:25201;6940:15;589:25201;;6940:15;589:25201;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;1237:66:19;589:25201:45;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;3202:4:15;;:::i;:::-;7119:14:45;589:25201;;;;;;;-1:-1:-1;;589:25201:45;7119:14;589:25201;7221:17;589:25201;;7221:17;589:25201;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;5081:6:17;-1:-1:-1;;;;;589:25201:45;5072:4:17;5064:23;5060:145;;589:25201:45;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;5060:145:17;4835:29;;;589:25201:45;5165:29:17;589:25201:45;;5165:29:17;589:25201:45;;;;;;-1:-1:-1;;589:25201:45;;;;5215:1;589:25201;;5163:42;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;5215:1;:::i;589:25201::-;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;4658:6:17;589:25201:45;4649:4:17;4641:23;;;:120;;;;589:25201:45;4624:251:17;;;966:10:18;589:25201:45;;;;;;;;;;;;;4468:23:15;4464:108;;-1:-1:-1;;;;;589:25201:45;;;6293:31;;589:25201;;;;-1:-1:-1;;;6122:52:17;;589:25201:45;;;;6122:52:17;;;589:25201:45;;6122:52:17;;;589:25201:45;-1:-1:-1;6118:437:17;;1805:47:29;;;;589:25201:45;6484:60:17;589:25201:45;;;;6484:60:17;6118:437;6216:40;-1:-1:-1;;;;;;;;;;;6216:40:17;;;6212:120;;1748:29:29;;;:34;1744:119;;-1:-1:-1;;;;;;;;;;;589:25201:45;;-1:-1:-1;;;;;;589:25201:45;;;;;2407:36:29;-1:-1:-1;;2407:36:29;589:25201:45;;2458:15:29;:11;;589:25201:45;4065:25:36;;4107:55;4065:25;;;;;;;;:::i;:::-;4107:55;;:::i;2454:148:29:-;6163:9;;;;6159:70;;589:25201:45;6159:70:29;6199:19;;;589:25201:45;6199:19:29;589:25201:45;;6199:19:29;1744:119;1805:47;;;589:25201:45;1805:47:29;589:25201:45;;;;1805:47:29;6212:120:17;6283:34;;;589:25201:45;6283:34:17;589:25201:45;;;;6283:34:17;6122:52;;;;589:25201:45;6122:52:17;;589:25201:45;6122:52:17;;;;;;589:25201:45;6122:52:17;;;:::i;:::-;;;589:25201:45;;;;;6122:52:17;;;;;;;-1:-1:-1;6122:52:17;;589:25201:45;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;4464:108:15;4514:47;;;589:25201:45;4514:47:15;966:10:18;589:25201:45;;1003:25;589:25201;;;;4514:47:15;4641:120:17;-1:-1:-1;;;;;;;;;;;589:25201:45;-1:-1:-1;;;;;589:25201:45;4719:42:17;;;-1:-1:-1;4641:120:17;;;589:25201:45;;;;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;;;;;;;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;;;;4301:16:16;589:25201:45;;;;4724:16:16;;:34;;;;589:25201:45;;4788:16:16;:50;;;;589:25201:45;4853:13:16;:30;;;;589:25201:45;4849:91:16;;;-1:-1:-1;;589:25201:45;;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;4977:67:16;;589:25201:45;5714:24;;;;;:44;;;589:25201;;;;6891:76:16;;:::i;:::-;;;:::i;:::-;5879:42:45;5910:10;5879:42;:::i;:::-;;5931:36;5910:10;5931:36;:::i;:::-;;5977:34;5910:10;5977:34;:::i;:::-;;3202:4:15;;:::i;:::-;6643:10:45;589:25201;;-1:-1:-1;;;;;;589:25201:45;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;-1:-1:-1;;;;;589:25201:45;6669:11;-1:-1:-1;;6669:11:45;589:25201;;;;6109:26;589:25201;5064:101:16;;589:25201:45;5064:101:16;589:25201:45;5140:14:16;589:25201:45;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;5140:14:16;589:25201:45;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;5714:44;5742:16;;;;5714:44;;4977:67:16;-1:-1:-1;;589:25201:45;;;-1:-1:-1;;;;;;;;;;;589:25201:45;4977:67:16;;;4849:91;4906:23;;;589:25201:45;4906:23:16;589:25201:45;;4906:23:16;4853:30;4870:13;;;4853:30;;;4788:50;4816:4;4808:25;:30;;-1:-1:-1;4788:50:16;;4724:34;;;-1:-1:-1;4724:34:16;;589:25201:45;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;:::i;:::-;1944:72:19;;:::i;:::-;3202:4:15;;:::i;:::-;5163:42:45;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;21956:10;;;:::i;:::-;589:25201;;;;21997:4;589:25201;;;;;;;;;;;;-1:-1:-1;589:25201:45;;;;-1:-1:-1;589:25201:45;;;22033:18;;589:25201;;22117:123;22224:16;22117:92;22169:7;22118:34;589:25201;22135:17;;22300:11;22135:17;;589:25201;22118:34;;:::i;22300:11::-;-1:-1:-1;;;;;589:25201:45;;22328:32;589:25201;;22328:32;589:25201;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;13320:7;589:25201;;:::i;:::-;;;;;;13320:7;:::i;589:25201::-;;;;;;-1:-1:-1;;589:25201:45;;;;;13320:7;589:25201;;;;:::i;:::-;5163:42;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;13058:12;13320:7;;:::i;589:25201::-;;;;;;-1:-1:-1;;589:25201:45;;;;;;1944:72:19;;:::i;:::-;5178:4:45;589:25201;5171:18;;5163:42;;;:::i;:::-;589:25201;5278:11;589:25201;;;;;;20863:10;;;:::i;:::-;-1:-1:-1;589:25201:45;;;;20904:4;589:25201;;;;;;;;20915:10;589:25201;;;;;;;;5163:42;;;:::i;:::-;5215:1;;;:::i;:::-;21038:7;20987:34;5278:11;589:25201;;21004:17;;589:25201;;;20987:34;;:::i;:::-;589:25201;21061:17;20986:92;589:25201;21061:17;;589:25201;;;20986:92;;:::i;:::-;21093:16;20986:123;21093:16;;;589:25201;;;20986:123;;:::i;:::-;21124:15;;21120:121;;589:25201;;21038:7;589:25201;21272:34;589:25201;;;;21272:34;;:::i;:::-;589:25201;;;;;;;;21335:36;589:25201;20915:10;21335:36;;589:25201;21120:121;589:25201;;;5278:11;589:25201;;;-1:-1:-1;;;25022:28:45;;25044:4;589:25201;25022:28;;589:25201;;;;;-1:-1:-1;;;;;589:25201:45;;;25022:28;589:25201;;25022:28;;;;;;;589:25201;25022:28;;;21120:121;-1:-1:-1;25065:16:45;;;;;;-1:-1:-1;5278:11:45;589:25201;;;-1:-1:-1;;;25097:25:45;;20915:10;589:25201;25097:25;;589:25201;;;;;;;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;25097:25;;;;;;;;;21038:7;25097:25;21272:34;25097:25;;;25061:129;;;21120:121;;;;;25097:25;;;589:25201;25097:25;589:25201;25097:25;;;;;;;;:::i;:::-;;;;;:::i;:::-;;;;;;;;;;;589:25201;;;;;;;;;25061:129;589:25201;;-1:-1:-1;;;25153:26:45;;20915:10;589:25201;25153:26;;589:25201;;;;;;;;-1:-1:-1;589:25201:45;;;;;;;;-1:-1:-1;;25153:26:45;;;;;;;21038:7;25153:26;21272:34;25153:26;;;25061:129;;;;25153:26;;;589:25201;25153:26;589:25201;25153:26;;;;;;;:::i;:::-;;;;;25022:28;;;;589:25201;25022:28;;589:25201;25022:28;;;;;;589:25201;25022:28;;;:::i;:::-;;;589:25201;;;;;25022:28;;;;;;;-1:-1:-1;25022:28:45;;589:25201;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;;;;;3396:56;589:25201;;;;;3396:56;589:25201;;;;;;-1:-1:-1;589:25201:45;;;;;-1:-1:-1;589:25201:45;;;3396:56;;589:25201;3396:56;;589:25201;3396:56;;589:25201;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;966:10:18;-1:-1:-1;;;;;589:25201:45;;6441:34:15;6437:102;;6549:37;589:25201:45;;;6549:37:15;:::i;6437:102::-;6498:30;;;589:25201:45;6498:30:15;589:25201:45;;6498:30:15;589:25201:45;;;;;;-1:-1:-1;;589:25201:45;;;;;;3105:26;589:25201;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;5350:25:15;589:25201:45;;;;:::i;:::-;5320:18:15;3202:4;5320:18;;;:::i;3202:4::-;5350:25;:::i;589:25201:45:-;;;;;;-1:-1:-1;;589:25201:45;;;;;;1944:72:19;;:::i;:::-;5163:42:45;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;5376:46;589:25201;5385:14;589:25201;;5384:15;5376:46;:::i;:::-;19543:10;;;:::i;:::-;-1:-1:-1;589:25201:45;;;;19584:4;589:25201;;;;;;;;19595:10;589:25201;;;;;;;5385:14;19700;589:25201;;19700:14;;589:25201;;;;19696:25;;;;;;19676:264;19955:13;;589:25201;20007:3;19974:31;589:25201;;;19974:31;:::i;:::-;19970:35;;;;;20046:27;20061:11;;;;:::i;:::-;20046:27;;:::i;:::-;20026:17;;;;;;:::i;:::-;589:25201;;;;;;;;;20007:3;;;589:25201;19955:13;;589:25201;;;;;;;;;;;;;;;;19970:35;;;;;589:25201;20114:11;;;;;;20191:20;;;;20187:340;;20094:83;589:25201;;;;;;19779:12;19595:10;20542:58;589:25201;19595:10;20542:58;;589:25201;20187:340;589:25201;-1:-1:-1;;;;;589:25201:45;20231:37;589:25201;;19595:10;589:25201;19595:10;;;;;25491:59;;;;:::i;:::-;589:25201;;;;;;25619:15;;25615:167;;20227:290;;;;20187:340;;;25615:167;589:25201;25675:24;;;;;;;;;:::i;:::-;589:25201;;;25615:167;;;;589:25201;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;20227:290;589:25201;;-1:-1:-1;;;589:25201:45;1328:43:35;;;19595:10:45;1328:43:35;;;589:25201:45;;;;;;;;1328:43:35;;;;;589:25201:45;;1328:43:35;:::i;:::-;20227:290:45;;20127:3;589:25201;;;;;;-1:-1:-1;;589:25201:45;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;20099:13;;589:25201;;;;;;;;;;;;19723:3;19746:17;;;;;;;:::i;:::-;19779:12;589:25201;19779:12;19746:30;;589:25201;19746:45;19742:89;;19863:43;19882:17;;;;;:::i;19863:43::-;589:25201;-1:-1:-1;;589:25201:45;;;;;;;;19723:3;589:25201;19681:13;;;589:25201;;;;;;;;;;;;19742:89;19811:5;;;;589:25201;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;:::i;:::-;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;:::i;:::-;;5163:42;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;589:25201;;14264:4;589:25201;;;;;14264:17;589:25201;;;;;;-1:-1:-1;589:25201:45;;;;;-1:-1:-1;589:25201:45;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;2974:23;589:25201;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;12050:4;589:25201;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;1110:1;589:25201;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;;;;;;;;;;;;;;;-1:-1:-1;;;3551:47:15;;;:87;;;;589:25201:45;;;;;;;3551:87:15;-1:-1:-1;;;1134:40:20;;-1:-1:-1;3551:87:15;;;589:25201:45;;;;-1:-1:-1;;;;;589:25201:45;;;;;;:::o;:::-;;;;-1:-1:-1;;;;;589:25201:45;;;;;;:::o;:::-;;;1328:43:35;;589:25201:45;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;-1:-1:-1;;589:25201:45;;;;:::o;:::-;;;;;;;;;;;;;;;:::o;:::-;5178:4;589:25201;;;;;;5178:4;-1:-1:-1;589:25201:45;;;-1:-1:-1;589:25201:45;;;;;-1:-1:-1;589:25201:45;:::o;:::-;;;;:::o;:::-;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;4759:191:15;-1:-1:-1;589:25201:45;-1:-1:-1;;;;;;;;;;;589:25201:45;;4919:24:15;589:25201:45;-1:-1:-1;589:25201:45;4919:24:15;589:25201:45;4759:191:15;:::o;589:25201:45:-;;;;:::o;:::-;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;-1:-1:-1;589:25201:45;;-1:-1:-1;589:25201:45;;;;;;-1:-1:-1;589:25201:45;:::o;:::-;;;;;;;;;;:::o;:::-;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;:::o;:::-;;;;;;;;;;;;5121:102;;;5163:42;5178:4;589:25201;5171:18;;5163:42;:::i;:::-;13360:10;;;:::i;:::-;589:25201;;;;13401:4;589:25201;;;;;13401:17;589:25201;;;;;;-1:-1:-1;589:25201:45;;;;-1:-1:-1;589:25201:45;13450:17;;;;589:25201;13496:19;;;;589:25201;13545:21;;;;589:25201;13530:36;;;:53;;;5121:102;13526:378;;5121:102;589:25201;;;;13545:21;13933:86;13979:7;13934:28;13933:117;589:25201;;;13934:28;:::i;:::-;589:25201;14002:17;;;589:25201;13933:86;;:::i;:::-;14034:16;;589:25201;13933:117;;:::i;:::-;5121:102;:::o;13526:378::-;13620:96;13765:16;13620:96;13752:29;13620:96;13751:65;13620:96;;:::i;:::-;13765:16;;589:25201;13752:29;;:::i;:::-;13496:19;589:25201;13751:65;;:::i;:::-;589:25201;13873:7;589:25201;;;;;;13873:7;589:25201;;;;;;;13979:7;13934:28;13844:49;13933:117;13858:35;;13933:86;13858:35;13545:21;13858:35;;:::i;:::-;13844:49;;:::i;:::-;13526:378;;;;13530:53;13570:13;;;;13530:53;;589:25201;;;;:::o;:::-;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;15240:1120;15327:10;;;:::i;:::-;15368:21;;;;;589:25201;;15352:12;;;:37;;15348:74;;15468:109;:84;15587:29;15352:12;;15468:84;;:::i;:::-;15560:16;;;589:25201;15468:109;2414:482:42;;;589:25201:45;;;2570:213:42;;;;;;;;34863:71:43;;;;589:25201:45;2414:482:42;;15468:109:45;15587:29;;;:::i;:::-;15692;15666:15;589:25201;3174:152:42;;;3155:5;;;15692:29:45;:::i;:::-;15666:15;15751:19;;589:25201;15784:12;;;;15780:462;;;;15240:1120;15352:12;;;;589:25201;;;;;;;16304:49;589:25201;15352:12;16304:49;;15240:1120::o;15780:462::-;16078:17;2570:213:42;15995:29:45;2570:213:42;;15865:7:45;589:25201;;;;2570:213:42;;;15887:29:45;;;;:::i;:::-;15995;:::i;:::-;16078:17;589:25201;15865:7;589:25201;;34863:71:43;;;589:25201:45;;;3174:152:42;589:25201:45;;1859:6:42;;;;16157:29:45;;;;:::i;:::-;589:25201;;;15780:462;;;;;15348:74;15405:7;;;;:::o;16464:171::-;16525:4;589:25201;16565:1;16568:12;;;;;;16464:171;;:::o;16582:5::-;589:25201;;5163:42;16525:4;589:25201;5171:18;;5163:42;:::i;:::-;5215:1;;;:::i;:::-;589:25201;16551:15;;12282:528;;12414:12;;;589:25201;;12466:10;589:25201;12458:18;;;12454:67;;12282:528;589:25201;12540:8;589:25201;12534:14;;;12530:59;;12282:528;12606:12;;;;589:25201;;12721:33;12722:11;;;;:::i;:::-;12742;589:25201;12721:33;2414:482:42;;;589:25201:45;;;2570:213:42;;;;;;;;34863:71:43;;;;589:25201:45;2414:482:42;;12721:33:45;12697:57;;589:25201;;;12282:528::o;589:25201::-;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;12530:59;12564:14;;12530:59;;;12454:67;12492:18;-1:-1:-1;12454:67:45;;;589:25201;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;:::o;:::-;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;:::o;:::-;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;;;;2709:128:19;589:25201:45;1237:66:19;589:25201:45;;2770:61:19;;2709:128::o;2770:61::-;2805:15;;;-1:-1:-1;2805:15:19;;-1:-1:-1;2805:15:19;589:25201:45;;;;;;;;;;:::i;:::-;;;;;;;;:::i;:::-;;;;-1:-1:-1;589:25201:45;;;;:::o;:::-;;;:::o;:::-;;;;;;;;;;;;;;;;;;:::o;4148:103:15:-;966:10:18;-1:-1:-1;589:25201:45;;;;;;;;;;;;4468:23:15;4464:108;;4148:103::o;4464:108::-;4514:47;;;-1:-1:-1;4514:47:15;966:10:18;4514:47:15;589:25201:45;935:23;589:25201;;;-1:-1:-1;4514:47:15;4148:103;-1:-1:-1;589:25201:45;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;;;;;966:10:18;589:25201:45;;;;;;;;;;4468:23:15;4464:108;;4148:103;:::o;4464:108::-;4514:47;;;-1:-1:-1;4514:47:15;966:10:18;4514:47:15;589:25201:45;;;;-1:-1:-1;4514:47:15;7270:387;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;966:10:18;;589:25201:45;-1:-1:-1;;;;;;;;;;;589:25201:45;;7532:40:15;7509:4;7586:11;:::o;7432:219::-;7628:12;589:25201:45;7628:12:15;:::o;7270:387::-;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;966:10:18;;589:25201:45;1003:25;;-1:-1:-1;;;;;;;;;;;7532:40:15;589:25201:45;7532:40:15;7509:4;7586:11;:::o;7270:387::-;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;966:10:18;;589:25201:45;935:23;;-1:-1:-1;;;;;;;;;;;7532:40:15;589:25201:45;7532:40:15;7509:4;7586:11;:::o;7270:387::-;589:25201:45;;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;;;966:10:18;;589:25201:45;;-1:-1:-1;;;;;;;;;;;7532:40:15;589:25201:45;7532:40:15;7509:4;7586:11;:::o;7432:219::-;7628:12;;589:25201:45;7628:12:15;:::o;7894:388::-;589:25201:45;;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;;;;;-1:-1:-1;;;;;589:25201:45;;;;;;;;;;;;;;;-1:-1:-1;;589:25201:45;;;966:10:18;;589:25201:45;;8157:40:15;;589:25201:45;8157:40:15;589:25201:45;8211:11:15;:::o;589:25201:45:-;;;;:::o;:::-;;;-1:-1:-1;;;589:25201:45;;;;;;;;;;;;;;;;;-1:-1:-1;;;589:25201:45;;;;;;;22678:1999;22767:10;22192:17;22767:10;:::i;:::-;-1:-1:-1;22819:10:45;-1:-1:-1;589:25201:45;;;;;;;;;22767:4;589:25201;;;;5163:42;;22192:17;5171:18;5163:42;:::i;:::-;5215:1;22192:17;5215:1;:::i;:::-;589:25201;;22872:18;22868:895;;22678:1999;23777:11;23773:204;;22678:1999;24028:19;;;;589:25201;;;;;;;1859:6:42;;;589:25201:45;;;;24320:62;22192:17;1859:6:42;;24507:7:45;1859:6:42;24392:59:45;1859:6:42;;;;589:25201:45;;;24355:17;589:25201;;24355:17;;589:25201;24320:62;2414:482:42;;;589:25201:45;;;2570:213:42;;;;;;;;34863:71:43;;;;589:25201:45;2414:482:42;;24392:59:45;3174:152:42;24589:17:45;;589:25201;;;;;;24636:34;589:25201;22819:10;24636:34;;22678:1999::o;23773:204::-;589:25201;;;1859:6:42;;;589:25201:45;;;1859:6:42;589:25201:45;;;23773:204;;;22868:895;23060:17;;;589:25201;23211:7;;23105:59;;589:25201;;;2570:213:42;;;;;;;;;;34863:71:43;;;589:25201:45;23021:70;2414:482:42;23105:59:45;3174:152:42;22192:17:45;23364;;589:25201;;;2218:6:42;;;;;;589:25201:45;;;;23479:15;23475:278;;22868:895;;;;23475:278;23553:16;;;589:25201;;;;;;1859:6:42;;;589:25201:45;;;1859:6:42;589:25201:45;;;23475:278;;;8370:720:35;;-1:-1:-1;8507:421:35;8370:720;8507:421;;;;;;;;;;;;-1:-1:-1;8507:421:35;;8942:15;;-1:-1:-1;;;;;;589:25201:45;;8960:26:35;:31;8942:68;8938:146;;8370:720;:::o;8938:146::-;-1:-1:-1;;;;9033:40:35;;;-1:-1:-1;;;;;589:25201:45;;;;9033:40:35;589:25201:45;;;9033:40:35;8942:68;9009:1;8994:16;;8942:68;;7082:141:16;589:25201:45;-1:-1:-1;;;;;;;;;;;589:25201:45;;;;7148:18:16;7144:73;;7082:141::o;7144:73::-;7189:17;;;-1:-1:-1;7189:17:16;;-1:-1:-1;7189:17:16;4437:582:36;;4609:8;;-1:-1:-1;589:25201:45;;5690:21:36;:17;;5815:158;;;;;;5686:354;6010:19;;;5710:1;6010:19;;5710:1;6010:19;4605:408;589:25201:45;;4857:22:36;:49;;;4605:408;4853:119;;4985:17;;:::o;4853:119::-;-1:-1:-1;;;4878:1:36;4933:24;;;-1:-1:-1;;;;;589:25201:45;;;;4933:24:36;589:25201:45;;;4933:24:36;4857:49;4883:18;;;:23;4857:49;",
+    "linkReferences": {},
+    "immutableReferences": {
+      "36031": [
+        { "start": 5429, "length": 32 },
+        { "start": 5678, "length": 32 }
+      ]
+    }
+  },
+  "methodIdentifiers": {
+    "ADMIN_ROLE()": "75b238fc",
+    "DEFAULT_ADMIN_ROLE()": "a217fddf",
+    "ETH_PID()": "bfc3ebba",
+    "RCC()": "a72d5bf4",
+    "RCC_PID()": "0522de3c",
+    "UPGRADE_INTERFACE_VERSION()": "ad3cb1cc",
+    "UPGRADE_ROLE()": "b908afa8",
+    "addPool(address,uint256,uint256,uint256,bool)": "b6d9d919",
+    "claim(uint256)": "379607f5",
+    "claimPaused()": "ab5e124a",
+    "deposit(uint256,uint256)": "e2bbb158",
+    "depositETH()": "f6326fb3",
+    "endBlock()": "083c6323",
+    "getMultiplier(uint256,uint256)": "8dbb1e3a",
+    "getRoleAdmin(bytes32)": "248a9ca3",
+    "grantRole(bytes32,address)": "2f2ff15d",
+    "hasRole(bytes32,address)": "91d14854",
+    "initialize(address,uint256,uint256,uint256)": "4ec81af1",
+    "massUpdatePools()": "630b5ba1",
+    "pauseClaim()": "8ff095f9",
+    "pauseWithdraw()": "6155e3de",
+    "paused()": "5c975abb",
+    "pendingRCC(uint256,address)": "3b82783e",
+    "pendingRCCByBlockNumber(uint256,address,uint256)": "41721ab7",
+    "pool(uint256)": "fe313112",
+    "poolLength()": "081e3eda",
+    "proxiableUUID()": "52d1902d",
+    "rccPerBlock()": "70ff0173",
+    "renounceRole(bytes32,address)": "36568abe",
+    "restakeBySystem(uint256,address)": "4a4ec609",
+    "restakeByUser(uint256)": "f80e79d7",
+    "revokeRole(bytes32,address)": "d547741f",
+    "setEndBlock(uint256)": "c713aa94",
+    "setPoolWeight(uint256,uint256,bool)": "fad07ece",
+    "setRCC(address)": "f5485d32",
+    "setRCCPerBlock(uint256)": "bed66c08",
+    "setStartBlock(uint256)": "f35e4a6e",
+    "stakingBalance(uint256,address)": "11548234",
+    "startBlock()": "48cd4cb1",
+    "supportsInterface(bytes4)": "01ffc9a7",
+    "totalPoolWeight()": "02559004",
+    "unpauseClaim()": "de065caa",
+    "unpauseWithdraw()": "5bb6d007",
+    "unstake(uint256,uint256)": "9e2c8a5b",
+    "updatePool(uint256)": "51eb05a6",
+    "updatePool(uint256,uint256,uint256)": "d86c0444",
+    "upgradeToAndCall(address,bytes)": "4f1ef286",
+    "user(uint256,address)": "37849b3c",
+    "withdraw(uint256)": "2e1a7d4d",
+    "withdrawAmount(uint256,address)": "ff423357",
+    "withdrawPaused()": "2f3ffb9f"
+  },
+  "rawMetadata": "{\"compiler\":{\"version\":\"0.8.26+commit.8a97fa7a\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"name\":\"AccessControlBadConfirmation\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"},{\"internalType\":\"bytes32\",\"name\":\"neededRole\",\"type\":\"bytes32\"}],\"name\":\"AccessControlUnauthorizedAccount\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"target\",\"type\":\"address\"}],\"name\":\"AddressEmptyCode\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"implementation\",\"type\":\"address\"}],\"name\":\"ERC1967InvalidImplementation\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ERC1967NonPayable\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"EnforcedPause\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"ExpectedPause\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"FailedCall\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"InvalidInitialization\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"NotInitializing\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"}],\"name\":\"SafeERC20FailedOperation\",\"type\":\"error\"},{\"inputs\":[],\"name\":\"UUPSUnauthorizedCallContext\",\"type\":\"error\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"slot\",\"type\":\"bytes32\"}],\"name\":\"UUPSUnsupportedProxiableUUID\",\"type\":\"error\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"stTokenAddress\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolWeight\",\"type\":\"uint256\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"lastRewardBlock\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"minDepositAmount\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"unstakeLockedBlocks\",\"type\":\"uint256\"}],\"name\":\"AddPool\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"pid\",\"type\":\"uint256\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"}],\"name\":\"AutoRestakeBySystem\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolId\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"rccReward\",\"type\":\"uint256\"}],\"name\":\"Claim\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolId\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"Deposit\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"uint64\",\"name\":\"version\",\"type\":\"uint64\"}],\"name\":\"Initialized\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[],\"name\":\"PauseClaim\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[],\"name\":\"PauseWithdraw\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"}],\"name\":\"Paused\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolId\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"RequestUnstake\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"role\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"previousAdminRole\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"newAdminRole\",\"type\":\"bytes32\"}],\"name\":\"RoleAdminChanged\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"role\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"sender\",\"type\":\"address\"}],\"name\":\"RoleGranted\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"bytes32\",\"name\":\"role\",\"type\":\"bytes32\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"sender\",\"type\":\"address\"}],\"name\":\"RoleRevoked\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"endBlock\",\"type\":\"uint256\"}],\"name\":\"SetEndBlock\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolId\",\"type\":\"uint256\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolWeight\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"totalPoolWeight\",\"type\":\"uint256\"}],\"name\":\"SetPoolWeight\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"contract IERC20\",\"name\":\"RCC\",\"type\":\"address\"}],\"name\":\"SetRCC\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"rccPerBlock\",\"type\":\"uint256\"}],\"name\":\"SetRCCPerBlock\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"startBlock\",\"type\":\"uint256\"}],\"name\":\"SetStartBlock\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[],\"name\":\"UnpauseClaim\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[],\"name\":\"UnpauseWithdraw\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"}],\"name\":\"Unpaused\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolId\",\"type\":\"uint256\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"lastRewardBlock\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"totalRCC\",\"type\":\"uint256\"}],\"name\":\"UpdatePool\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolId\",\"type\":\"uint256\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"minDepositAmount\",\"type\":\"uint256\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"unstakeLockedBlocks\",\"type\":\"uint256\"}],\"name\":\"UpdatePoolInfo\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"implementation\",\"type\":\"address\"}],\"name\":\"Upgraded\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"user\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"poolId\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"},{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"blockNumber\",\"type\":\"uint256\"}],\"name\":\"Withdraw\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"ADMIN_ROLE\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"DEFAULT_ADMIN_ROLE\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"ETH_PID\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"RCC\",\"outputs\":[{\"internalType\":\"contract IERC20\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"RCC_PID\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"UPGRADE_INTERFACE_VERSION\",\"outputs\":[{\"internalType\":\"string\",\"name\":\"\",\"type\":\"string\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"UPGRADE_ROLE\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"_stTokenAddress\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"_poolWeight\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_minDepositAmount\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_unstakeLockedBlocks\",\"type\":\"uint256\"},{\"internalType\":\"bool\",\"name\":\"_withUpdate\",\"type\":\"bool\"}],\"name\":\"addPool\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"}],\"name\":\"claim\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"claimPaused\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_amount\",\"type\":\"uint256\"}],\"name\":\"deposit\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"depositETH\",\"outputs\":[],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"endBlock\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_from\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_to\",\"type\":\"uint256\"}],\"name\":\"getMultiplier\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"multiplier\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"role\",\"type\":\"bytes32\"}],\"name\":\"getRoleAdmin\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"role\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"}],\"name\":\"grantRole\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"role\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"}],\"name\":\"hasRole\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"contract IERC20\",\"name\":\"_RCC\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"_startBlock\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_endBlock\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_rccPerBlock\",\"type\":\"uint256\"}],\"name\":\"initialize\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"massUpdatePools\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"pauseClaim\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"pauseWithdraw\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"paused\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"address\",\"name\":\"_user\",\"type\":\"address\"}],\"name\":\"pendingRCC\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"address\",\"name\":\"_user\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"_blockNumber\",\"type\":\"uint256\"}],\"name\":\"pendingRCCByBlockNumber\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"name\":\"pool\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"stTokenAddress\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"poolWeight\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"lastRewardBlock\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"accRCCPerST\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"stTokenAmount\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"minDepositAmount\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"unstakeLockedBlocks\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"poolLength\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"proxiableUUID\",\"outputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"rccPerBlock\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"role\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"callerConfirmation\",\"type\":\"address\"}],\"name\":\"renounceRole\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"address\",\"name\":\"_user\",\"type\":\"address\"}],\"name\":\"restakeBySystem\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"}],\"name\":\"restakeByUser\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"role\",\"type\":\"bytes32\"},{\"internalType\":\"address\",\"name\":\"account\",\"type\":\"address\"}],\"name\":\"revokeRole\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_endBlock\",\"type\":\"uint256\"}],\"name\":\"setEndBlock\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_poolWeight\",\"type\":\"uint256\"},{\"internalType\":\"bool\",\"name\":\"_withUpdate\",\"type\":\"bool\"}],\"name\":\"setPoolWeight\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"contract IERC20\",\"name\":\"_RCC\",\"type\":\"address\"}],\"name\":\"setRCC\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_rccPerBlock\",\"type\":\"uint256\"}],\"name\":\"setRCCPerBlock\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_startBlock\",\"type\":\"uint256\"}],\"name\":\"setStartBlock\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"address\",\"name\":\"_user\",\"type\":\"address\"}],\"name\":\"stakingBalance\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"startBlock\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes4\",\"name\":\"interfaceId\",\"type\":\"bytes4\"}],\"name\":\"supportsInterface\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"totalPoolWeight\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"unpauseClaim\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"unpauseWithdraw\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_amount\",\"type\":\"uint256\"}],\"name\":\"unstake\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"}],\"name\":\"updatePool\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_minDepositAmount\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"_unstakeLockedBlocks\",\"type\":\"uint256\"}],\"name\":\"updatePool\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"newImplementation\",\"type\":\"address\"},{\"internalType\":\"bytes\",\"name\":\"data\",\"type\":\"bytes\"}],\"name\":\"upgradeToAndCall\",\"outputs\":[],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"},{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"name\":\"user\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"stAmount\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"finishedRCC\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"pendingRCC\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"}],\"name\":\"withdraw\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"_pid\",\"type\":\"uint256\"},{\"internalType\":\"address\",\"name\":\"_user\",\"type\":\"address\"}],\"name\":\"withdrawAmount\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"requestAmount\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"pendingWithdrawAmount\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"withdrawPaused\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"}],\"devdoc\":{\"errors\":{\"AccessControlBadConfirmation()\":[{\"details\":\"The caller of a function is not the expected one. NOTE: Don't confuse with {AccessControlUnauthorizedAccount}.\"}],\"AccessControlUnauthorizedAccount(address,bytes32)\":[{\"details\":\"The `account` is missing a role.\"}],\"AddressEmptyCode(address)\":[{\"details\":\"There's no code at `target` (it is not a contract).\"}],\"ERC1967InvalidImplementation(address)\":[{\"details\":\"The `implementation` of the proxy is invalid.\"}],\"ERC1967NonPayable()\":[{\"details\":\"An upgrade function sees `msg.value > 0` that may be lost.\"}],\"EnforcedPause()\":[{\"details\":\"The operation failed because the contract is paused.\"}],\"ExpectedPause()\":[{\"details\":\"The operation failed because the contract is not paused.\"}],\"FailedCall()\":[{\"details\":\"A call to an address target failed. The target may have reverted.\"}],\"InvalidInitialization()\":[{\"details\":\"The contract is already initialized.\"}],\"NotInitializing()\":[{\"details\":\"The contract is not initializing.\"}],\"SafeERC20FailedOperation(address)\":[{\"details\":\"An operation with an ERC-20 token failed.\"}],\"UUPSUnauthorizedCallContext()\":[{\"details\":\"The call is from an unauthorized context.\"}],\"UUPSUnsupportedProxiableUUID(bytes32)\":[{\"details\":\"The storage `slot` is unsupported as a UUID.\"}]},\"events\":{\"Initialized(uint64)\":{\"details\":\"Triggered when the contract has been initialized or reinitialized.\"},\"Paused(address)\":{\"details\":\"Emitted when the pause is triggered by `account`.\"},\"RoleAdminChanged(bytes32,bytes32,bytes32)\":{\"details\":\"Emitted when `newAdminRole` is set as ``role``'s admin role, replacing `previousAdminRole` `DEFAULT_ADMIN_ROLE` is the starting admin for all roles, despite {RoleAdminChanged} not being emitted to signal this.\"},\"RoleGranted(bytes32,address,address)\":{\"details\":\"Emitted when `account` is granted `role`. `sender` is the account that originated the contract call. This account bears the admin role (for the granted role). Expected in cases where the role was granted using the internal {AccessControl-_grantRole}.\"},\"RoleRevoked(bytes32,address,address)\":{\"details\":\"Emitted when `account` is revoked `role`. `sender` is the account that originated the contract call:   - if using `revokeRole`, it is the admin role bearer   - if using `renounceRole`, it is the role bearer (i.e. `account`)\"},\"Unpaused(address)\":{\"details\":\"Emitted when the pause is lifted by `account`.\"},\"Upgraded(address)\":{\"details\":\"Emitted when the implementation is upgraded.\"}},\"kind\":\"dev\",\"methods\":{\"claim(uint256)\":{\"params\":{\"_pid\":\"Id of the pool to be claimed from\"}},\"deposit(uint256,uint256)\":{\"params\":{\"_amount\":\"Amount of staking tokens to be deposited\",\"_pid\":\"Id of the pool to be deposited to\"}},\"getMultiplier(uint256,uint256)\":{\"params\":{\"_from\":\"From block number (included)\",\"_to\":\"To block number (exluded)\"}},\"getRoleAdmin(bytes32)\":{\"details\":\"Returns the admin role that controls `role`. See {grantRole} and {revokeRole}. To change a role's admin, use {_setRoleAdmin}.\"},\"grantRole(bytes32,address)\":{\"details\":\"Grants `role` to `account`. If `account` had not been already granted `role`, emits a {RoleGranted} event. Requirements: - the caller must have ``role``'s admin role. May emit a {RoleGranted} event.\"},\"hasRole(bytes32,address)\":{\"details\":\"Returns `true` if `account` has been granted `role`.\"},\"paused()\":{\"details\":\"Returns true if the contract is paused, and false otherwise.\"},\"proxiableUUID()\":{\"details\":\"Implementation of the ERC-1822 {proxiableUUID} function. This returns the storage slot used by the implementation. It is used to validate the implementation's compatibility when performing an upgrade. IMPORTANT: A proxy pointing at a proxiable contract should not be considered proxiable itself, because this risks bricking a proxy that upgrades to it, by delegating to itself until out of gas. Thus it is critical that this function revert if invoked through a proxy. This is guaranteed by the `notDelegated` modifier.\"},\"renounceRole(bytes32,address)\":{\"details\":\"Revokes `role` from the calling account. Roles are often managed via {grantRole} and {revokeRole}: this function's purpose is to provide a mechanism for accounts to lose their privileges if they are compromised (such as when a trusted device is misplaced). If the calling account had been revoked `role`, emits a {RoleRevoked} event. Requirements: - the caller must be `callerConfirmation`. May emit a {RoleRevoked} event.\"},\"revokeRole(bytes32,address)\":{\"details\":\"Revokes `role` from `account`. If `account` had been granted `role`, emits a {RoleRevoked} event. Requirements: - the caller must have ``role``'s admin role. May emit a {RoleRevoked} event.\"},\"supportsInterface(bytes4)\":{\"details\":\"See {IERC165-supportsInterface}.\"},\"unstake(uint256,uint256)\":{\"params\":{\"_amount\":\"amount of staking tokens to be withdrawn\",\"_pid\":\"Id of the pool to be withdrawn from\"}},\"upgradeToAndCall(address,bytes)\":{\"custom:oz-upgrades-unsafe-allow-reachable\":\"delegatecall\",\"details\":\"Upgrade the implementation of the proxy to `newImplementation`, and subsequently execute the function call encoded in `data`. Calls {_authorizeUpgrade}. Emits an {Upgraded} event.\"},\"withdraw(uint256)\":{\"params\":{\"_pid\":\"Id of the pool to be withdrawn from\"}}},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{\"addPool(address,uint256,uint256,uint256,bool)\":{\"notice\":\"Add a new staking to pool. Can only be called by admin DO NOT add the same staking token more than once. RCC rewards will be messed up if you do\"},\"claim(uint256)\":{\"notice\":\"Claim RCC tokens reward\"},\"deposit(uint256,uint256)\":{\"notice\":\"Deposit staking token for RCC rewards Before depositing, user needs approve this contract to be able to spend or transfer their staking tokens\"},\"depositETH()\":{\"notice\":\"Deposit staking ETH for RCC rewards\"},\"getMultiplier(uint256,uint256)\":{\"notice\":\"Return reward multiplier over given _from to _to block. [_from, _to)\"},\"initialize(address,uint256,uint256,uint256)\":{\"notice\":\"Set RCC token address. Set basic info when deploying.\"},\"massUpdatePools()\":{\"notice\":\"Update reward variables for all pools. Be careful of gas spending!\"},\"pauseClaim()\":{\"notice\":\"Pause claim. Can only be called by admin.\"},\"pauseWithdraw()\":{\"notice\":\"Pause withdraw. Can only be called by admin.\"},\"pendingRCC(uint256,address)\":{\"notice\":\"Get pending RCC amount of user in pool\"},\"pendingRCCByBlockNumber(uint256,address,uint256)\":{\"notice\":\"Get pending RCC amount of user by block number in pool\"},\"poolLength()\":{\"notice\":\"Get the length/amount of pool\"},\"setEndBlock(uint256)\":{\"notice\":\"Update staking end block. Can only be called by admin.\"},\"setPoolWeight(uint256,uint256,bool)\":{\"notice\":\"Update the given pool's weight. Can only be called by admin.\"},\"setRCC(address)\":{\"notice\":\"Set RCC token address. Can only be called by admin\"},\"setRCCPerBlock(uint256)\":{\"notice\":\"Update the RCC reward amount per block. Can only be called by admin.\"},\"setStartBlock(uint256)\":{\"notice\":\"Update staking start block. Can only be called by admin.\"},\"stakingBalance(uint256,address)\":{\"notice\":\"Get the staking amount of user\"},\"unpauseClaim()\":{\"notice\":\"Unpause claim. Can only be called by admin.\"},\"unpauseWithdraw()\":{\"notice\":\"Unpause withdraw. Can only be called by admin.\"},\"unstake(uint256,uint256)\":{\"notice\":\"Unstake staking tokens\"},\"updatePool(uint256)\":{\"notice\":\"Update reward variables of the given pool to be up-to-date.\"},\"updatePool(uint256,uint256,uint256)\":{\"notice\":\"Update the given pool's info (minDepositAmount and unstakeLockedBlocks). Can only be called by admin.\"},\"withdraw(uint256)\":{\"notice\":\"Withdraw the unlock unstake amount\"},\"withdrawAmount(uint256,address)\":{\"notice\":\"Get the withdraw amount info, including the locked unstake amount and the unlocked unstake amount\"}},\"version\":1}},\"settings\":{\"compilationTarget\":{\"src/RCCStake.sol\":\"RCCStake\"},\"evmVersion\":\"cancun\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\"},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[\":@openzeppelin-upgrades/=lib/openzeppelin-contracts-upgradeable/\",\":@openzeppelin/=lib/openzeppelin-contracts/\",\":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/\",\":forge-std/=lib/forge-std/src/\",\":halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/\",\":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/\",\":openzeppelin-contracts/=lib/openzeppelin-contracts/\"],\"viaIR\":true},\"sources\":{\"lib/openzeppelin-contracts-upgradeable/contracts/access/AccessControlUpgradeable.sol\":{\"keccak256\":\"0x0d4d7d19a052a2ef9d17b28450133631188b895e1755747fa8ad0280aadfb534\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://838551e10cc07e570b70aee1078e490658d3a0ab8f4adfd4f3f2a565200753da\",\"dweb:/ipfs/QmceT7R3Pqzywyxr3MSEA7VXU4axZAPS6BLy92iV97rGdG\"]},\"lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol\":{\"keccak256\":\"0xdb4d24ee2c087c391d587cd17adfe5b3f9d93b3110b1388c2ab6c7c0ad1dcd05\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://ab7b6d5b9e2b88176312967fe0f0e78f3d9a1422fa5e4b64e2440c35869b5d08\",\"dweb:/ipfs/QmXKYWWyzcLg1B2k7Sb1qkEXgLCYfXecR9wYW5obRzWP1Q\"]},\"lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol\":{\"keccak256\":\"0x63a7654b5c754cc5810bcd6860f0275bdd3d993aede20081616800923006f5d6\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://9b16d8f08342af07cae10d376d4e37fec730799f1a60e73c11d9341566fc4dd5\",\"dweb:/ipfs/QmdLgopkETkgKqJtCTHXrYi745TYndBQm1ovKc8SoQvNf3\"]},\"lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol\":{\"keccak256\":\"0xdbef5f0c787055227243a7318ef74c8a5a1108ca3a07f2b3a00ef67769e1e397\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://08e39f23d5b4692f9a40803e53a8156b72b4c1f9902a88cd65ba964db103dab9\",\"dweb:/ipfs/QmPKn6EYDgpga7KtpkA8wV2yJCYGMtc9K4LkJfhKX2RVSV\"]},\"lib/openzeppelin-contracts-upgradeable/contracts/utils/PausableUpgradeable.sol\":{\"keccak256\":\"0xa6bf6b7efe0e6625a9dcd30c5ddf52c4c24fe8372f37c7de9dbf5034746768d5\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://8c353ee3705bbf6fadb84c0fb10ef1b736e8ca3ca1867814349d1487ed207beb\",\"dweb:/ipfs/QmcugaPssrzGGE8q4YZKm2ZhnD3kCijjcgdWWg76nWt3FY\"]},\"lib/openzeppelin-contracts-upgradeable/contracts/utils/introspection/ERC165Upgradeable.sol\":{\"keccak256\":\"0xc8ed8d2056934b7675b695dec032f2920c2f5c6cf33a17ca85650940675323ab\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://3c8ccc75d1cd792d192aa09e54dd49ea35fe85baa9fcd17486f29227d9f29b89\",\"dweb:/ipfs/QmbboSbFUEiM9tdEgBwuTRb7bykFoJXZ7dsSr1PSREJXMr\"]},\"lib/openzeppelin-contracts/contracts/access/IAccessControl.sol\":{\"keccak256\":\"0x4d9a2b261b56a1e4a37bb038151dec98b952fed16de2bdfdda27e38e2b12b530\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://f724110f7aeb6151af800ab8c12e6060b29bda9e013f0ccb331eb754d6a7cbf0\",\"dweb:/ipfs/QmUcjzCZpxtUPdEThtAzE1f9LvuJiUGZxTdH9N6bHrb5Cf\"]},\"lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol\":{\"keccak256\":\"0x9b6b3e7803bc5f2f8cd7ad57db8ac1def61a9930a5a3107df4882e028a9605d7\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://da62d6be1f5c6edf577f0cb45666a8aa9c2086a4bac87d95d65f02e2f4c36a4b\",\"dweb:/ipfs/QmNkpvBpoCMvX8JwAFNSc5XxJ2q5BXJpL5L1txb4QkqVFF\"]},\"lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol\":{\"keccak256\":\"0xde7e9fd9aee8d4f40772f96bb3b58836cbc6dfc0227014a061947f8821ea9724\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://11fea9f8bc98949ac6709f0c1699db7430d2948137aa94d5a9e95a91f61a710a\",\"dweb:/ipfs/QmQdfRXxQjwP6yn3DVo1GHPpriKNcFghSPi94Z1oKEFUNS\"]},\"lib/openzeppelin-contracts/contracts/interfaces/IERC1967.sol\":{\"keccak256\":\"0xb25a4f11fa80c702bf5cd85adec90e6f6f507f32f4a8e6f5dbc31e8c10029486\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://6917f8a323e7811f041aecd4d9fd6e92455a6fba38a797ac6f6e208c7912b79d\",\"dweb:/ipfs/QmShuYv55wYHGi4EFkDB8QfF7ZCHoKk2efyz3AWY1ExSq7\"]},\"lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol\":{\"keccak256\":\"0xce41876e78d1badc0512229b4d14e4daf83bc1003d7f83978d18e0e56f965b9c\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://a2608291cb038b388d80b79a06b6118a42f7894ff67b7da10ec0dbbf5b2973ba\",\"dweb:/ipfs/QmWohqcBLbcxmA4eGPhZDXe5RYMMEEpFq22nfkaUMvTfw1\"]},\"lib/openzeppelin-contracts/contracts/interfaces/draft-IERC1822.sol\":{\"keccak256\":\"0xc42facb5094f2f35f066a7155bda23545e39a3156faef3ddc00185544443ba7d\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://d3b36282ab029b46bd082619a308a2ea11c309967b9425b7b7a6eb0b0c1c3196\",\"dweb:/ipfs/QmP2YVfDB2FoREax3vJu7QhDnyYRMw52WPrCD4vdT2kuDA\"]},\"lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Utils.sol\":{\"keccak256\":\"0x8decfa54cec979c824b044b8128cd91d713f72c71fd7dfa54974624d8c949898\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://271f914261a19d87117a777e0924ada545c16191ef9b00cc40b0134fc14ebc70\",\"dweb:/ipfs/QmdvVNWHGHQrGGPonZJs5NuzTevTjZRM2zayKrDJf7WBA2\"]},\"lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol\":{\"keccak256\":\"0xc59a78b07b44b2cf2e8ab4175fca91e8eca1eee2df7357b8d2a8833e5ea1f64c\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://5aa4f07e65444784c29cd7bfcc2341b34381e4e5b5da9f0c5bd00d7f430e66fa\",\"dweb:/ipfs/QmWRMh4Q9DpaU9GvsiXmDdoNYMyyece9if7hnfLz7uqzWM\"]},\"lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol\":{\"keccak256\":\"0xe06a3f08a987af6ad2e1c1e774405d4fe08f1694b67517438b467cecf0da0ef7\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://df6f0c459663c9858b6cba2cda1d14a7d05a985bed6d2de72bd8e78c25ee79db\",\"dweb:/ipfs/QmeTTxZ7qVk9rjEv2R4CpCwdf8UMCcRqDNMvzNxHc3Fnn9\"]},\"lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol\":{\"keccak256\":\"0x982c5cb790ab941d1e04f807120a71709d4c313ba0bfc16006447ffbd27fbbd5\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://8150ceb4ac947e8a442b2a9c017e01e880b2be2dd958f1fa9bc405f4c5a86508\",\"dweb:/ipfs/QmbcBmFX66AY6Kbhnd5gx7zpkgqnUafo43XnmayAM7zVdB\"]},\"lib/openzeppelin-contracts/contracts/utils/Address.sol\":{\"keccak256\":\"0xaaa1d17c1129b127a4a401db2fbd72960e2671474be3d08cae71ccdc42f7624c\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://cb2f27cd3952aa667e198fba0d9b7bcec52fbb12c16f013c25fe6fb52b29cc0e\",\"dweb:/ipfs/QmeuohBFoeyDPZA9JNCTEDz3VBfBD4EABWuWXVhHAuEpKR\"]},\"lib/openzeppelin-contracts/contracts/utils/Errors.sol\":{\"keccak256\":\"0x6afa713bfd42cf0f7656efa91201007ac465e42049d7de1d50753a373648c123\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://ba1d02f4847670a1b83dec9f7d37f0b0418d6043447b69f3a29a5f9efc547fcf\",\"dweb:/ipfs/QmQ7iH2keLNUKgq2xSWcRmuBE5eZ3F5whYAkAGzCNNoEWB\"]},\"lib/openzeppelin-contracts/contracts/utils/Panic.sol\":{\"keccak256\":\"0xf7fe324703a64fc51702311dc51562d5cb1497734f074e4f483bfb6717572d7a\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://c6a5ff4f9fd8649b7ee20800b7fa387d3465bd77cf20c2d1068cd5c98e1ed57a\",\"dweb:/ipfs/QmVSaVJf9FXFhdYEYeCEfjMVHrxDh5qL4CGkxdMWpQCrqG\"]},\"lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol\":{\"keccak256\":\"0xcf74f855663ce2ae00ed8352666b7935f6cddea2932fdf2c3ecd30a9b1cd0e97\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://9f660b1f351b757dfe01438e59888f31f33ded3afcf5cb5b0d9bf9aa6f320a8b\",\"dweb:/ipfs/QmarDJ5hZEgBtCmmrVzEZWjub9769eD686jmzb2XpSU1cM\"]},\"lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol\":{\"keccak256\":\"0x79796192ec90263f21b464d5bc90b777a525971d3de8232be80d9c4f9fb353b8\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://f6fda447a62815e8064f47eff0dd1cf58d9207ad69b5d32280f8d7ed1d1e4621\",\"dweb:/ipfs/QmfDRc7pxfaXB2Dh9np5Uf29Na3pQ7tafRS684wd3GLjVL\"]},\"lib/openzeppelin-contracts/contracts/utils/math/Math.sol\":{\"keccak256\":\"0x1225214420c83ebcca88f2ae2b50f053aaa7df7bd684c3e878d334627f2edfc6\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://6c5fab4970634f9ab9a620983dc1c8a30153981a0b1a521666e269d0a11399d3\",\"dweb:/ipfs/QmVRnBC575MESGkEHndjujtR7qub2FzU9RWy9eKLp4hPZB\"]},\"lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol\":{\"keccak256\":\"0x195533c86d0ef72bcc06456a4f66a9b941f38eb403739b00f21fd7c1abd1ae54\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://b1d578337048cad08c1c03041cca5978eff5428aa130c781b271ad9e5566e1f8\",\"dweb:/ipfs/QmPFKL2r9CBsMwmUqqdcFPfHZB2qcs9g1HDrPxzWSxomvy\"]},\"src/RCCStake.sol\":{\"keccak256\":\"0x44cbafdc60497e9fa67168915499d745618801ba33e926643d7110c8b1509fdc\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://9766c8f5d2df390473f7b97e2207a6087829dc563dc5a4cb60984fde6b65ea4b\",\"dweb:/ipfs/QmcfidAkcXU2sroZt1w9PJNETLtzMeXPtshAiHqqLSuTtN\"]}},\"version\":1}",
+  "metadata": {
+    "compiler": { "version": "0.8.26+commit.8a97fa7a" },
+    "language": "Solidity",
+    "output": {
+      "abi": [
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "AccessControlBadConfirmation"
+        },
+        {
+          "inputs": [
+            { "internalType": "address", "name": "account", "type": "address" },
+            {
+              "internalType": "bytes32",
+              "name": "neededRole",
+              "type": "bytes32"
+            }
+          ],
+          "type": "error",
+          "name": "AccessControlUnauthorizedAccount"
+        },
+        {
+          "inputs": [
+            { "internalType": "address", "name": "target", "type": "address" }
+          ],
+          "type": "error",
+          "name": "AddressEmptyCode"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "implementation",
+              "type": "address"
+            }
+          ],
+          "type": "error",
+          "name": "ERC1967InvalidImplementation"
+        },
+        { "inputs": [], "type": "error", "name": "ERC1967NonPayable" },
+        { "inputs": [], "type": "error", "name": "EnforcedPause" },
+        { "inputs": [], "type": "error", "name": "ExpectedPause" },
+        { "inputs": [], "type": "error", "name": "FailedCall" },
+        { "inputs": [], "type": "error", "name": "InvalidInitialization" },
+        { "inputs": [], "type": "error", "name": "NotInitializing" },
+        {
+          "inputs": [
+            { "internalType": "address", "name": "token", "type": "address" }
+          ],
+          "type": "error",
+          "name": "SafeERC20FailedOperation"
+        },
+        {
+          "inputs": [],
+          "type": "error",
+          "name": "UUPSUnauthorizedCallContext"
+        },
+        {
+          "inputs": [
+            { "internalType": "bytes32", "name": "slot", "type": "bytes32" }
+          ],
+          "type": "error",
+          "name": "UUPSUnsupportedProxiableUUID"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "stTokenAddress",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "poolWeight",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "lastRewardBlock",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "minDepositAmount",
+              "type": "uint256",
+              "indexed": false
+            },
+            {
+              "internalType": "uint256",
+              "name": "unstakeLockedBlocks",
+              "type": "uint256",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "AddPool",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "pid",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "user",
+              "type": "address",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "AutoRestakeBySystem",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "user",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "poolId",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "rccReward",
+              "type": "uint256",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "Claim",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "user",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "poolId",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "amount",
+              "type": "uint256",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "Deposit",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint64",
+              "name": "version",
+              "type": "uint64",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "Initialized",
+          "anonymous": false
+        },
+        {
+          "inputs": [],
+          "type": "event",
+          "name": "PauseClaim",
+          "anonymous": false
+        },
+        {
+          "inputs": [],
+          "type": "event",
+          "name": "PauseWithdraw",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "account",
+              "type": "address",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "Paused",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "user",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "poolId",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "amount",
+              "type": "uint256",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "RequestUnstake",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "bytes32",
+              "name": "role",
+              "type": "bytes32",
+              "indexed": true
+            },
+            {
+              "internalType": "bytes32",
+              "name": "previousAdminRole",
+              "type": "bytes32",
+              "indexed": true
+            },
+            {
+              "internalType": "bytes32",
+              "name": "newAdminRole",
+              "type": "bytes32",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "RoleAdminChanged",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "bytes32",
+              "name": "role",
+              "type": "bytes32",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "account",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "sender",
+              "type": "address",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "RoleGranted",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "bytes32",
+              "name": "role",
+              "type": "bytes32",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "account",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "address",
+              "name": "sender",
+              "type": "address",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "RoleRevoked",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "endBlock",
+              "type": "uint256",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "SetEndBlock",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "poolId",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "poolWeight",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "totalPoolWeight",
+              "type": "uint256",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "SetPoolWeight",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "contract IERC20",
+              "name": "RCC",
+              "type": "address",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "SetRCC",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "rccPerBlock",
+              "type": "uint256",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "SetRCCPerBlock",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "startBlock",
+              "type": "uint256",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "SetStartBlock",
+          "anonymous": false
+        },
+        {
+          "inputs": [],
+          "type": "event",
+          "name": "UnpauseClaim",
+          "anonymous": false
+        },
+        {
+          "inputs": [],
+          "type": "event",
+          "name": "UnpauseWithdraw",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "account",
+              "type": "address",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "Unpaused",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "poolId",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "lastRewardBlock",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "totalRCC",
+              "type": "uint256",
+              "indexed": false
+            }
+          ],
+          "type": "event",
+          "name": "UpdatePool",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "poolId",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "minDepositAmount",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "unstakeLockedBlocks",
+              "type": "uint256",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "UpdatePoolInfo",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "implementation",
+              "type": "address",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "Upgraded",
+          "anonymous": false
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "user",
+              "type": "address",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "poolId",
+              "type": "uint256",
+              "indexed": true
+            },
+            {
+              "internalType": "uint256",
+              "name": "amount",
+              "type": "uint256",
+              "indexed": false
+            },
+            {
+              "internalType": "uint256",
+              "name": "blockNumber",
+              "type": "uint256",
+              "indexed": true
+            }
+          ],
+          "type": "event",
+          "name": "Withdraw",
+          "anonymous": false
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "ADMIN_ROLE",
+          "outputs": [
+            { "internalType": "bytes32", "name": "", "type": "bytes32" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "DEFAULT_ADMIN_ROLE",
+          "outputs": [
+            { "internalType": "bytes32", "name": "", "type": "bytes32" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "ETH_PID",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "RCC",
+          "outputs": [
+            { "internalType": "contract IERC20", "name": "", "type": "address" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "RCC_PID",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "UPGRADE_INTERFACE_VERSION",
+          "outputs": [
+            { "internalType": "string", "name": "", "type": "string" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "UPGRADE_ROLE",
+          "outputs": [
+            { "internalType": "bytes32", "name": "", "type": "bytes32" }
+          ]
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "_stTokenAddress",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "_poolWeight",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "_minDepositAmount",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "_unstakeLockedBlocks",
+              "type": "uint256"
+            },
+            { "internalType": "bool", "name": "_withUpdate", "type": "bool" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "addPool"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "claim"
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "claimPaused",
+          "outputs": [{ "internalType": "bool", "name": "", "type": "bool" }]
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            { "internalType": "uint256", "name": "_amount", "type": "uint256" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "deposit"
+        },
+        {
+          "inputs": [],
+          "stateMutability": "payable",
+          "type": "function",
+          "name": "depositETH"
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "endBlock",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_from", "type": "uint256" },
+            { "internalType": "uint256", "name": "_to", "type": "uint256" }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "getMultiplier",
+          "outputs": [
+            {
+              "internalType": "uint256",
+              "name": "multiplier",
+              "type": "uint256"
+            }
+          ]
+        },
+        {
+          "inputs": [
+            { "internalType": "bytes32", "name": "role", "type": "bytes32" }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "getRoleAdmin",
+          "outputs": [
+            { "internalType": "bytes32", "name": "", "type": "bytes32" }
+          ]
+        },
+        {
+          "inputs": [
+            { "internalType": "bytes32", "name": "role", "type": "bytes32" },
+            { "internalType": "address", "name": "account", "type": "address" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "grantRole"
+        },
+        {
+          "inputs": [
+            { "internalType": "bytes32", "name": "role", "type": "bytes32" },
+            { "internalType": "address", "name": "account", "type": "address" }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "hasRole",
+          "outputs": [{ "internalType": "bool", "name": "", "type": "bool" }]
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "contract IERC20",
+              "name": "_RCC",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "_startBlock",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "_endBlock",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "_rccPerBlock",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "initialize"
+        },
+        {
+          "inputs": [],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "massUpdatePools"
+        },
+        {
+          "inputs": [],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "pauseClaim"
+        },
+        {
+          "inputs": [],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "pauseWithdraw"
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "paused",
+          "outputs": [{ "internalType": "bool", "name": "", "type": "bool" }]
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            { "internalType": "address", "name": "_user", "type": "address" }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "pendingRCC",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            { "internalType": "address", "name": "_user", "type": "address" },
+            {
+              "internalType": "uint256",
+              "name": "_blockNumber",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "pendingRCCByBlockNumber",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "pool",
+          "outputs": [
+            {
+              "internalType": "address",
+              "name": "stTokenAddress",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "poolWeight",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "lastRewardBlock",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "accRCCPerST",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "stTokenAmount",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "minDepositAmount",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "unstakeLockedBlocks",
+              "type": "uint256"
+            }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "poolLength",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "proxiableUUID",
+          "outputs": [
+            { "internalType": "bytes32", "name": "", "type": "bytes32" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "rccPerBlock",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [
+            { "internalType": "bytes32", "name": "role", "type": "bytes32" },
+            {
+              "internalType": "address",
+              "name": "callerConfirmation",
+              "type": "address"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "renounceRole"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            { "internalType": "address", "name": "_user", "type": "address" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "restakeBySystem"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "restakeByUser"
+        },
+        {
+          "inputs": [
+            { "internalType": "bytes32", "name": "role", "type": "bytes32" },
+            { "internalType": "address", "name": "account", "type": "address" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "revokeRole"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "_endBlock",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "setEndBlock"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            {
+              "internalType": "uint256",
+              "name": "_poolWeight",
+              "type": "uint256"
+            },
+            { "internalType": "bool", "name": "_withUpdate", "type": "bool" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "setPoolWeight"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "contract IERC20",
+              "name": "_RCC",
+              "type": "address"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "setRCC"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "_rccPerBlock",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "setRCCPerBlock"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "_startBlock",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "setStartBlock"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            { "internalType": "address", "name": "_user", "type": "address" }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "stakingBalance",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "startBlock",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "bytes4",
+              "name": "interfaceId",
+              "type": "bytes4"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "supportsInterface",
+          "outputs": [{ "internalType": "bool", "name": "", "type": "bool" }]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "totalPoolWeight",
+          "outputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "unpauseClaim"
+        },
+        {
+          "inputs": [],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "unpauseWithdraw"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            { "internalType": "uint256", "name": "_amount", "type": "uint256" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "unstake"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "updatePool"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            {
+              "internalType": "uint256",
+              "name": "_minDepositAmount",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "_unstakeLockedBlocks",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "updatePool"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "address",
+              "name": "newImplementation",
+              "type": "address"
+            },
+            { "internalType": "bytes", "name": "data", "type": "bytes" }
+          ],
+          "stateMutability": "payable",
+          "type": "function",
+          "name": "upgradeToAndCall"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "", "type": "uint256" },
+            { "internalType": "address", "name": "", "type": "address" }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "user",
+          "outputs": [
+            {
+              "internalType": "uint256",
+              "name": "stAmount",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "finishedRCC",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "pendingRCC",
+              "type": "uint256"
+            }
+          ]
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" }
+          ],
+          "stateMutability": "nonpayable",
+          "type": "function",
+          "name": "withdraw"
+        },
+        {
+          "inputs": [
+            { "internalType": "uint256", "name": "_pid", "type": "uint256" },
+            { "internalType": "address", "name": "_user", "type": "address" }
+          ],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "withdrawAmount",
+          "outputs": [
+            {
+              "internalType": "uint256",
+              "name": "requestAmount",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "pendingWithdrawAmount",
+              "type": "uint256"
+            }
+          ]
+        },
+        {
+          "inputs": [],
+          "stateMutability": "view",
+          "type": "function",
+          "name": "withdrawPaused",
+          "outputs": [{ "internalType": "bool", "name": "", "type": "bool" }]
+        }
+      ],
+      "devdoc": {
+        "kind": "dev",
+        "methods": {
+          "claim(uint256)": {
+            "params": { "_pid": "Id of the pool to be claimed from" }
+          },
+          "deposit(uint256,uint256)": {
+            "params": {
+              "_amount": "Amount of staking tokens to be deposited",
+              "_pid": "Id of the pool to be deposited to"
+            }
+          },
+          "getMultiplier(uint256,uint256)": {
+            "params": {
+              "_from": "From block number (included)",
+              "_to": "To block number (exluded)"
+            }
+          },
+          "getRoleAdmin(bytes32)": {
+            "details": "Returns the admin role that controls `role`. See {grantRole} and {revokeRole}. To change a role's admin, use {_setRoleAdmin}."
+          },
+          "grantRole(bytes32,address)": {
+            "details": "Grants `role` to `account`. If `account` had not been already granted `role`, emits a {RoleGranted} event. Requirements: - the caller must have ``role``'s admin role. May emit a {RoleGranted} event."
+          },
+          "hasRole(bytes32,address)": {
+            "details": "Returns `true` if `account` has been granted `role`."
+          },
+          "paused()": {
+            "details": "Returns true if the contract is paused, and false otherwise."
+          },
+          "proxiableUUID()": {
+            "details": "Implementation of the ERC-1822 {proxiableUUID} function. This returns the storage slot used by the implementation. It is used to validate the implementation's compatibility when performing an upgrade. IMPORTANT: A proxy pointing at a proxiable contract should not be considered proxiable itself, because this risks bricking a proxy that upgrades to it, by delegating to itself until out of gas. Thus it is critical that this function revert if invoked through a proxy. This is guaranteed by the `notDelegated` modifier."
+          },
+          "renounceRole(bytes32,address)": {
+            "details": "Revokes `role` from the calling account. Roles are often managed via {grantRole} and {revokeRole}: this function's purpose is to provide a mechanism for accounts to lose their privileges if they are compromised (such as when a trusted device is misplaced). If the calling account had been revoked `role`, emits a {RoleRevoked} event. Requirements: - the caller must be `callerConfirmation`. May emit a {RoleRevoked} event."
+          },
+          "revokeRole(bytes32,address)": {
+            "details": "Revokes `role` from `account`. If `account` had been granted `role`, emits a {RoleRevoked} event. Requirements: - the caller must have ``role``'s admin role. May emit a {RoleRevoked} event."
+          },
+          "supportsInterface(bytes4)": {
+            "details": "See {IERC165-supportsInterface}."
+          },
+          "unstake(uint256,uint256)": {
+            "params": {
+              "_amount": "amount of staking tokens to be withdrawn",
+              "_pid": "Id of the pool to be withdrawn from"
+            }
+          },
+          "upgradeToAndCall(address,bytes)": {
+            "custom:oz-upgrades-unsafe-allow-reachable": "delegatecall",
+            "details": "Upgrade the implementation of the proxy to `newImplementation`, and subsequently execute the function call encoded in `data`. Calls {_authorizeUpgrade}. Emits an {Upgraded} event."
+          },
+          "withdraw(uint256)": {
+            "params": { "_pid": "Id of the pool to be withdrawn from" }
+          }
+        },
+        "version": 1
+      },
+      "userdoc": {
+        "kind": "user",
+        "methods": {
+          "addPool(address,uint256,uint256,uint256,bool)": {
+            "notice": "Add a new staking to pool. Can only be called by admin DO NOT add the same staking token more than once. RCC rewards will be messed up if you do"
+          },
+          "claim(uint256)": { "notice": "Claim RCC tokens reward" },
+          "deposit(uint256,uint256)": {
+            "notice": "Deposit staking token for RCC rewards Before depositing, user needs approve this contract to be able to spend or transfer their staking tokens"
+          },
+          "depositETH()": { "notice": "Deposit staking ETH for RCC rewards" },
+          "getMultiplier(uint256,uint256)": {
+            "notice": "Return reward multiplier over given _from to _to block. [_from, _to)"
+          },
+          "initialize(address,uint256,uint256,uint256)": {
+            "notice": "Set RCC token address. Set basic info when deploying."
+          },
+          "massUpdatePools()": {
+            "notice": "Update reward variables for all pools. Be careful of gas spending!"
+          },
+          "pauseClaim()": {
+            "notice": "Pause claim. Can only be called by admin."
+          },
+          "pauseWithdraw()": {
+            "notice": "Pause withdraw. Can only be called by admin."
+          },
+          "pendingRCC(uint256,address)": {
+            "notice": "Get pending RCC amount of user in pool"
+          },
+          "pendingRCCByBlockNumber(uint256,address,uint256)": {
+            "notice": "Get pending RCC amount of user by block number in pool"
+          },
+          "poolLength()": { "notice": "Get the length/amount of pool" },
+          "setEndBlock(uint256)": {
+            "notice": "Update staking end block. Can only be called by admin."
+          },
+          "setPoolWeight(uint256,uint256,bool)": {
+            "notice": "Update the given pool's weight. Can only be called by admin."
+          },
+          "setRCC(address)": {
+            "notice": "Set RCC token address. Can only be called by admin"
+          },
+          "setRCCPerBlock(uint256)": {
+            "notice": "Update the RCC reward amount per block. Can only be called by admin."
+          },
+          "setStartBlock(uint256)": {
+            "notice": "Update staking start block. Can only be called by admin."
+          },
+          "stakingBalance(uint256,address)": {
+            "notice": "Get the staking amount of user"
+          },
+          "unpauseClaim()": {
+            "notice": "Unpause claim. Can only be called by admin."
+          },
+          "unpauseWithdraw()": {
+            "notice": "Unpause withdraw. Can only be called by admin."
+          },
+          "unstake(uint256,uint256)": { "notice": "Unstake staking tokens" },
+          "updatePool(uint256)": {
+            "notice": "Update reward variables of the given pool to be up-to-date."
+          },
+          "updatePool(uint256,uint256,uint256)": {
+            "notice": "Update the given pool's info (minDepositAmount and unstakeLockedBlocks). Can only be called by admin."
+          },
+          "withdraw(uint256)": {
+            "notice": "Withdraw the unlock unstake amount"
+          },
+          "withdrawAmount(uint256,address)": {
+            "notice": "Get the withdraw amount info, including the locked unstake amount and the unlocked unstake amount"
+          }
+        },
+        "version": 1
+      }
+    },
+    "settings": {
+      "remappings": [
+        "@openzeppelin-upgrades/=lib/openzeppelin-contracts-upgradeable/",
+        "@openzeppelin/=lib/openzeppelin-contracts/",
+        "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+        "forge-std/=lib/forge-std/src/",
+        "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+        "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/"
+      ],
+      "optimizer": { "enabled": true, "runs": 200 },
+      "metadata": { "bytecodeHash": "ipfs" },
+      "compilationTarget": { "src/RCCStake.sol": "RCCStake" },
+      "evmVersion": "cancun",
+      "libraries": {},
+      "viaIR": true
+    },
+    "sources": {
+      "lib/openzeppelin-contracts-upgradeable/contracts/access/AccessControlUpgradeable.sol": {
+        "keccak256": "0x0d4d7d19a052a2ef9d17b28450133631188b895e1755747fa8ad0280aadfb534",
+        "urls": [
+          "bzz-raw://838551e10cc07e570b70aee1078e490658d3a0ab8f4adfd4f3f2a565200753da",
+          "dweb:/ipfs/QmceT7R3Pqzywyxr3MSEA7VXU4axZAPS6BLy92iV97rGdG"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol": {
+        "keccak256": "0xdb4d24ee2c087c391d587cd17adfe5b3f9d93b3110b1388c2ab6c7c0ad1dcd05",
+        "urls": [
+          "bzz-raw://ab7b6d5b9e2b88176312967fe0f0e78f3d9a1422fa5e4b64e2440c35869b5d08",
+          "dweb:/ipfs/QmXKYWWyzcLg1B2k7Sb1qkEXgLCYfXecR9wYW5obRzWP1Q"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol": {
+        "keccak256": "0x63a7654b5c754cc5810bcd6860f0275bdd3d993aede20081616800923006f5d6",
+        "urls": [
+          "bzz-raw://9b16d8f08342af07cae10d376d4e37fec730799f1a60e73c11d9341566fc4dd5",
+          "dweb:/ipfs/QmdLgopkETkgKqJtCTHXrYi745TYndBQm1ovKc8SoQvNf3"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol": {
+        "keccak256": "0xdbef5f0c787055227243a7318ef74c8a5a1108ca3a07f2b3a00ef67769e1e397",
+        "urls": [
+          "bzz-raw://08e39f23d5b4692f9a40803e53a8156b72b4c1f9902a88cd65ba964db103dab9",
+          "dweb:/ipfs/QmPKn6EYDgpga7KtpkA8wV2yJCYGMtc9K4LkJfhKX2RVSV"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts-upgradeable/contracts/utils/PausableUpgradeable.sol": {
+        "keccak256": "0xa6bf6b7efe0e6625a9dcd30c5ddf52c4c24fe8372f37c7de9dbf5034746768d5",
+        "urls": [
+          "bzz-raw://8c353ee3705bbf6fadb84c0fb10ef1b736e8ca3ca1867814349d1487ed207beb",
+          "dweb:/ipfs/QmcugaPssrzGGE8q4YZKm2ZhnD3kCijjcgdWWg76nWt3FY"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts-upgradeable/contracts/utils/introspection/ERC165Upgradeable.sol": {
+        "keccak256": "0xc8ed8d2056934b7675b695dec032f2920c2f5c6cf33a17ca85650940675323ab",
+        "urls": [
+          "bzz-raw://3c8ccc75d1cd792d192aa09e54dd49ea35fe85baa9fcd17486f29227d9f29b89",
+          "dweb:/ipfs/QmbboSbFUEiM9tdEgBwuTRb7bykFoJXZ7dsSr1PSREJXMr"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/access/IAccessControl.sol": {
+        "keccak256": "0x4d9a2b261b56a1e4a37bb038151dec98b952fed16de2bdfdda27e38e2b12b530",
+        "urls": [
+          "bzz-raw://f724110f7aeb6151af800ab8c12e6060b29bda9e013f0ccb331eb754d6a7cbf0",
+          "dweb:/ipfs/QmUcjzCZpxtUPdEThtAzE1f9LvuJiUGZxTdH9N6bHrb5Cf"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol": {
+        "keccak256": "0x9b6b3e7803bc5f2f8cd7ad57db8ac1def61a9930a5a3107df4882e028a9605d7",
+        "urls": [
+          "bzz-raw://da62d6be1f5c6edf577f0cb45666a8aa9c2086a4bac87d95d65f02e2f4c36a4b",
+          "dweb:/ipfs/QmNkpvBpoCMvX8JwAFNSc5XxJ2q5BXJpL5L1txb4QkqVFF"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol": {
+        "keccak256": "0xde7e9fd9aee8d4f40772f96bb3b58836cbc6dfc0227014a061947f8821ea9724",
+        "urls": [
+          "bzz-raw://11fea9f8bc98949ac6709f0c1699db7430d2948137aa94d5a9e95a91f61a710a",
+          "dweb:/ipfs/QmQdfRXxQjwP6yn3DVo1GHPpriKNcFghSPi94Z1oKEFUNS"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/interfaces/IERC1967.sol": {
+        "keccak256": "0xb25a4f11fa80c702bf5cd85adec90e6f6f507f32f4a8e6f5dbc31e8c10029486",
+        "urls": [
+          "bzz-raw://6917f8a323e7811f041aecd4d9fd6e92455a6fba38a797ac6f6e208c7912b79d",
+          "dweb:/ipfs/QmShuYv55wYHGi4EFkDB8QfF7ZCHoKk2efyz3AWY1ExSq7"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol": {
+        "keccak256": "0xce41876e78d1badc0512229b4d14e4daf83bc1003d7f83978d18e0e56f965b9c",
+        "urls": [
+          "bzz-raw://a2608291cb038b388d80b79a06b6118a42f7894ff67b7da10ec0dbbf5b2973ba",
+          "dweb:/ipfs/QmWohqcBLbcxmA4eGPhZDXe5RYMMEEpFq22nfkaUMvTfw1"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC1822.sol": {
+        "keccak256": "0xc42facb5094f2f35f066a7155bda23545e39a3156faef3ddc00185544443ba7d",
+        "urls": [
+          "bzz-raw://d3b36282ab029b46bd082619a308a2ea11c309967b9425b7b7a6eb0b0c1c3196",
+          "dweb:/ipfs/QmP2YVfDB2FoREax3vJu7QhDnyYRMw52WPrCD4vdT2kuDA"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Utils.sol": {
+        "keccak256": "0x8decfa54cec979c824b044b8128cd91d713f72c71fd7dfa54974624d8c949898",
+        "urls": [
+          "bzz-raw://271f914261a19d87117a777e0924ada545c16191ef9b00cc40b0134fc14ebc70",
+          "dweb:/ipfs/QmdvVNWHGHQrGGPonZJs5NuzTevTjZRM2zayKrDJf7WBA2"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol": {
+        "keccak256": "0xc59a78b07b44b2cf2e8ab4175fca91e8eca1eee2df7357b8d2a8833e5ea1f64c",
+        "urls": [
+          "bzz-raw://5aa4f07e65444784c29cd7bfcc2341b34381e4e5b5da9f0c5bd00d7f430e66fa",
+          "dweb:/ipfs/QmWRMh4Q9DpaU9GvsiXmDdoNYMyyece9if7hnfLz7uqzWM"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": {
+        "keccak256": "0xe06a3f08a987af6ad2e1c1e774405d4fe08f1694b67517438b467cecf0da0ef7",
+        "urls": [
+          "bzz-raw://df6f0c459663c9858b6cba2cda1d14a7d05a985bed6d2de72bd8e78c25ee79db",
+          "dweb:/ipfs/QmeTTxZ7qVk9rjEv2R4CpCwdf8UMCcRqDNMvzNxHc3Fnn9"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol": {
+        "keccak256": "0x982c5cb790ab941d1e04f807120a71709d4c313ba0bfc16006447ffbd27fbbd5",
+        "urls": [
+          "bzz-raw://8150ceb4ac947e8a442b2a9c017e01e880b2be2dd958f1fa9bc405f4c5a86508",
+          "dweb:/ipfs/QmbcBmFX66AY6Kbhnd5gx7zpkgqnUafo43XnmayAM7zVdB"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/utils/Address.sol": {
+        "keccak256": "0xaaa1d17c1129b127a4a401db2fbd72960e2671474be3d08cae71ccdc42f7624c",
+        "urls": [
+          "bzz-raw://cb2f27cd3952aa667e198fba0d9b7bcec52fbb12c16f013c25fe6fb52b29cc0e",
+          "dweb:/ipfs/QmeuohBFoeyDPZA9JNCTEDz3VBfBD4EABWuWXVhHAuEpKR"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/utils/Errors.sol": {
+        "keccak256": "0x6afa713bfd42cf0f7656efa91201007ac465e42049d7de1d50753a373648c123",
+        "urls": [
+          "bzz-raw://ba1d02f4847670a1b83dec9f7d37f0b0418d6043447b69f3a29a5f9efc547fcf",
+          "dweb:/ipfs/QmQ7iH2keLNUKgq2xSWcRmuBE5eZ3F5whYAkAGzCNNoEWB"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/utils/Panic.sol": {
+        "keccak256": "0xf7fe324703a64fc51702311dc51562d5cb1497734f074e4f483bfb6717572d7a",
+        "urls": [
+          "bzz-raw://c6a5ff4f9fd8649b7ee20800b7fa387d3465bd77cf20c2d1068cd5c98e1ed57a",
+          "dweb:/ipfs/QmVSaVJf9FXFhdYEYeCEfjMVHrxDh5qL4CGkxdMWpQCrqG"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol": {
+        "keccak256": "0xcf74f855663ce2ae00ed8352666b7935f6cddea2932fdf2c3ecd30a9b1cd0e97",
+        "urls": [
+          "bzz-raw://9f660b1f351b757dfe01438e59888f31f33ded3afcf5cb5b0d9bf9aa6f320a8b",
+          "dweb:/ipfs/QmarDJ5hZEgBtCmmrVzEZWjub9769eD686jmzb2XpSU1cM"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol": {
+        "keccak256": "0x79796192ec90263f21b464d5bc90b777a525971d3de8232be80d9c4f9fb353b8",
+        "urls": [
+          "bzz-raw://f6fda447a62815e8064f47eff0dd1cf58d9207ad69b5d32280f8d7ed1d1e4621",
+          "dweb:/ipfs/QmfDRc7pxfaXB2Dh9np5Uf29Na3pQ7tafRS684wd3GLjVL"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/utils/math/Math.sol": {
+        "keccak256": "0x1225214420c83ebcca88f2ae2b50f053aaa7df7bd684c3e878d334627f2edfc6",
+        "urls": [
+          "bzz-raw://6c5fab4970634f9ab9a620983dc1c8a30153981a0b1a521666e269d0a11399d3",
+          "dweb:/ipfs/QmVRnBC575MESGkEHndjujtR7qub2FzU9RWy9eKLp4hPZB"
+        ],
+        "license": "MIT"
+      },
+      "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol": {
+        "keccak256": "0x195533c86d0ef72bcc06456a4f66a9b941f38eb403739b00f21fd7c1abd1ae54",
+        "urls": [
+          "bzz-raw://b1d578337048cad08c1c03041cca5978eff5428aa130c781b271ad9e5566e1f8",
+          "dweb:/ipfs/QmPFKL2r9CBsMwmUqqdcFPfHZB2qcs9g1HDrPxzWSxomvy"
+        ],
+        "license": "MIT"
+      },
+      "src/RCCStake.sol": {
+        "keccak256": "0x44cbafdc60497e9fa67168915499d745618801ba33e926643d7110c8b1509fdc",
+        "urls": [
+          "bzz-raw://9766c8f5d2df390473f7b97e2207a6087829dc563dc5a4cb60984fde6b65ea4b",
+          "dweb:/ipfs/QmcfidAkcXU2sroZt1w9PJNETLtzMeXPtshAiHqqLSuTtN"
+        ],
+        "license": "MIT"
+      }
+    },
+    "version": 1
+  },
+  "id": 45
+}
